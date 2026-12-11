@@ -1,0 +1,7 @@
+.venv
+web/node_modules
+web/dist
+**/__pycache__
+docs
+.hypothesis
+.pytest_cache

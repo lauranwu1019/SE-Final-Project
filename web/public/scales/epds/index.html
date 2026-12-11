@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>愛丁堡產後憂鬱量表 (EPDS) — 孕產媽咪好鬱悶！怎麼解決？</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <a href="/" style="display:inline-block;margin-bottom:12px;color:inherit;font-size:0.92rem">← 回到心徑</a>
+    <header class="poster-header">
+      <div class="header-decor-left" aria-hidden="true">
+        <svg viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+          <path d="M45 78 C45 55, 32 42, 18 32" stroke="#b98389" stroke-width="2" fill="none" stroke-linecap="round" />
+          <path d="M45 78 C46 50, 56 36, 72 26" stroke="#b98389" stroke-width="2" fill="none" stroke-linecap="round" />
+          <path d="M45 78 C45 56, 45 40, 45 20" stroke="#b98389" stroke-width="2" fill="none" stroke-linecap="round" />
+          <ellipse cx="26" cy="38" rx="9" ry="5" transform="rotate(-35 26 38)" fill="#d8a7b1" />
+          <ellipse cx="20" cy="52" rx="8" ry="4.5" transform="rotate(-18 20 52)" fill="#e6beae" />
+          <ellipse cx="45" cy="24" rx="5" ry="9" fill="#c792a4" />
+          <ellipse cx="64" cy="32" rx="9" ry="5" transform="rotate(35 64 32)" fill="#d8a7b1" />
+          <ellipse cx="69" cy="48" rx="8" ry="4.5" transform="rotate(18 69 48)" fill="#e6beae" />
+        </svg>
+      </div>
+
+      <div class="header-center">
+        <h1>孕產媽咪好鬱悶！怎麼解決？</h1>
+        <p class="lead-text">當媽媽自覺情緒出現問題時，可以透過以下3個方式</p>
+        <div class="steps-stack">
+          <div class="step-pill">一、先使用「愛丁堡產後憂鬱量表」自評轉介專業治療</div>
+          <div class="step-pill">二、建議家人及親友傾聽陪伴媽咪給予支持</div>
+          <div class="step-pill">三、向婦產科醫師及專業醫師諮詢</div>
+        </div>
+      </div>
+
+      <div class="header-decor-right" aria-hidden="true">
+        <svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+          <!-- 溫暖陪伴小狗意象插畫 -->
+          <ellipse cx="66" cy="64" rx="26" ry="18" fill="#f3c59b" />
+          <circle cx="42" cy="44" r="16" fill="#f6d2b0" />
+          <ellipse cx="30" cy="44" rx="5" ry="11" transform="rotate(15 30 44)" fill="#d99b66" />
+          <ellipse cx="54" cy="43" rx="5" ry="10" transform="rotate(-18 54 43)" fill="#d99b66" />
+          <circle cx="37" cy="42" r="2.2" fill="#4a3728" />
+          <circle cx="46" cy="42" r="2.2" fill="#4a3728" />
+          <ellipse cx="41.5" cy="47" rx="3" ry="2.2" fill="#4a3728" />
+          <path d="M36 56 Q42 60 49 56" stroke="#b37aa0" stroke-width="4" fill="none" stroke-linecap="round" />
+          <rect x="44" y="75" width="8" height="16" rx="4" fill="#f3c59b" />
+          <rect x="76" y="75" width="8" height="16" rx="4" fill="#f3c59b" />
+          <path d="M90 58 Q103 48 99 40" stroke="#f3c59b" stroke-width="6" fill="none" stroke-linecap="round" />
+        </svg>
+      </div>
+    </header>
+
+    <section class="scale-intro">
+      <h2>愛丁堡產後憂鬱量表，請您評估過去七天內自己的情況</h2>
+    </section>
+
+    <form id="epdsForm" novalidate>
+      <div class="table-wrapper">
+        <table class="epds-table">
+          <thead>
+            <tr>
+              <th class="col-topic"><span class="badge-header">題目</span></th>
+              <th class="col-opt"><span class="badge-header">選項</span></th>
+              <th class="col-opt"><span class="badge-header">選項</span></th>
+              <th class="col-opt"><span class="badge-header">選項</span></th>
+              <th class="col-opt"><span class="badge-header">選項</span></th>
+            </tr>
+          </thead>
+          <tbody id="questionsBody">
+            <!-- 由 script.js 動態渲染 10 題 -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn-submit">計算總分與評估建議</button>
+        <button type="reset" class="btn-reset" id="resetBtn">清除重填</button>
+      </div>
+    </form>
+
+    <section id="resultBox" class="result-panel" aria-live="polite"></section>
+
+    <section class="legend-section">
+      <ul class="legend-list">
+        <li>
+          <span class="dot dot-green" aria-hidden="true"></span>
+          <span><strong class="score-label">9 分以下：</strong>您的身心狀況不錯，請繼續維持。</span>
+        </li>
+        <li>
+          <span class="dot dot-orange" aria-hidden="true"></span>
+          <span><strong class="score-label">10～12分：</strong>請注意～您目前狀況可能有情緒困擾，建議您與身旁的人多聊聊，給心情一個出口，必要時可尋求專業人員協助。</span>
+        </li>
+        <li>
+          <span class="dot dot-red" aria-hidden="true"></span>
+          <span><strong class="score-label">13以上：</strong>您的身心健康狀況可能需要醫療專業的協助，請找專業醫師協助處理。</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

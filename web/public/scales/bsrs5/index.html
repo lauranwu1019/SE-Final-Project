@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>心情溫度計 (BSRS-5)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <a href="/" style="display:inline-block;margin-bottom:12px;color:inherit;font-size:0.92rem">← 回到心徑</a>
+    <h1>心情溫度計 (BSRS-5)</h1>
+    <p class="subtitle">簡式健康量表</p>
+
+    <p class="instruction">
+      請仔細回想一下，最近一週內，這些問題使您感到困擾或苦惱的程度，然後選擇一個最能代表您感覺的答案。
+    </p>
+
+    <form id="bsrsForm">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>心理／身體狀況評估項目</th>
+              <th>完全沒有<br />(0)</th>
+              <th>輕微<br />(1)</th>
+              <th>中等程度<br />(2)</th>
+              <th>厲害<br />(3)</th>
+              <th>非常厲害<br />(4)</th>
+            </tr>
+          </thead>
+          <tbody id="questionsBody"></tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn-calc">計算分數與評估結果</button>
+        <button type="reset" class="btn-reset" id="resetBtn">清除重填</button>
+      </div>
+    </form>
+
+    <section id="resultBox" class="result-box" aria-live="polite"></section>
+
+    <section class="guide-section">
+      <strong>前五題總分參考標準：</strong>
+      <ul>
+        <li><strong>0–5 分：</strong>一般正常範圍</li>
+        <li><strong>6–9 分：</strong>輕度情緒困擾，建議找親友談談，抒發情緒</li>
+        <li><strong>10–14 分：</strong>中度情緒困擾，建議尋求心理衛生或精神醫療專業諮詢</li>
+        <li><strong>15 分以上：</strong>重中度情緒困擾，建議尋求精神醫療專業諮詢</li>
+      </ul>
+      <p><strong>補充提醒：</strong>有自殺想法評分為 2 分以上（中等程度）時，建議尋求精神醫療專業諮詢。</p>
+
+      <div class="footer-meta">
+        <div>資料來源：BSRS-5 由臺大醫院精神科李明濱教授等人編製</div>
+        <div>心徑心理健康網 關心您</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>老年憂鬱症量表 (GDS-15)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <a href="/" style="display:inline-block;margin-bottom:12px;color:inherit;font-size:0.92rem">← 回到心徑</a>
+    <header class="header">
+      <div class="header-left">
+        <h1>老年憂鬱症量表(GDS-15)</h1>
+        <div class="instruction">
+          請您評估過去七天內自己的情況
+        </div>
+      </div>
+      <div class="header-illustration" aria-hidden="true">
+        <!-- 關懷長者意象插畫 SVG -->
+        <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="120" fill="none" />
+          <!-- 窗戶與背景 -->
+          <line x1="160" y1="10" x2="160" y2="70" stroke="#cbd5e1" stroke-width="2" />
+          <line x1="140" y1="35" x2="180" y2="35" stroke="#cbd5e1" stroke-width="1.5" />
+          <rect x="140" y="10" width="40" height="60" fill="none" stroke="#cbd5e1" stroke-width="2" />
+          <!-- 室內盆栽 -->
+          <path d="M175 75 L185 75 L182 85 L178 85 Z" fill="#94a3b8" />
+          <path d="M180 75 Q176 65 174 62 Q180 66 180 75 Q184 64 186 63" fill="#64748b" />
+          <!-- 長者座椅 -->
+          <path d="M75 95 L95 95 L100 70 L80 70 Z" fill="#94a3b8" opacity="0.4" />
+          <path d="M70 70 C70 50, 95 50, 95 70" stroke="#64748b" stroke-width="4" fill="none" />
+          <rect x="72" y="70" width="26" height="18" rx="4" fill="#cbd5e1" />
+          <!-- 長者 (銀髮長輩) -->
+          <circle cx="85" cy="45" r="8" fill="#e2e8f0" />
+          <path d="M82 39 C80 39, 81 35, 85 35 C89 35, 90 39, 88 41" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+          <path d="M80 53 C76 60, 78 82, 85 82 C92 82, 94 65, 88 53 Z" fill="#475569" />
+          <path d="M85 45 C86 48, 84 52, 83 54" stroke="#e2e8f0" stroke-width="2" fill="none" />
+          <path d="M78 60 Q72 65, 75 72" stroke="#475569" stroke-width="3.5" fill="none" stroke-linecap="round" />
+          <!-- 關懷陪伴者 -->
+          <circle cx="115" cy="48" r="7" fill="#f1f5f9" />
+          <path d="M112 43 C110 43, 112 39, 116 39 C120 39, 118 43, 116 45" fill="#334155" />
+          <path d="M110 55 C106 62, 108 82, 116 82 C122 82, 122 65, 118 55 Z" fill="#64748b" />
+          <path d="M110 60 Q100 64, 94 68" stroke="#64748b" stroke-width="3" fill="none" stroke-linecap="round" />
+          <path d="M94 68 Q90 66, 88 68" stroke="#e2e8f0" stroke-width="2" fill="none" />
+          <!-- 溫暖微風 -->
+          <path d="M100 35 Q102 30, 100 25 Q104 22, 106 28" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </div>
+    </header>
+
+    <form id="gdsForm">
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th class="col-question">請根據您過去一週的感受，回答下列問題</th>
+              <th class="col-option">是</th>
+              <th class="col-option">否</th>
+            </tr>
+          </thead>
+          <tbody id="questionsBody">
+            <!-- 題目將由 JavaScript 動態生成 -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary">計算分數與評估結果</button>
+        <button type="reset" class="btn-secondary" id="btnReset">清除重填</button>
+      </div>
+    </form>
+
+    <section id="resultSection" class="result-box" aria-live="polite"></section>
+
+    <footer class="footer-info">
+      <div class="scoring-guide">
+        <h3>評估標準說明</h3>
+        <ul>
+          <li><strong>總分 5 分以下：</strong>健康狀況</li>
+          <li><strong>總分 6–9 分：</strong>有輕微憂鬱傾向，建議找家人或朋友聊聊</li>
+          <li><strong>總分 10 分以上：</strong>屬於需積極關懷、轉介專業醫療或接受心理諮商治療</li>
+        </ul>
+        <p class="warning-note">※ 分數愈高表示愈有憂鬱傾向，建議與身心科醫師一同討論和治療。</p>
+      </div>
+      <div class="hotline-box">
+        <span class="hotline-title">24小時安心專線：</span>
+        <a href="tel:1925" class="phone-link">1925</a>
+        <span class="divider">|</span>
+        <span class="hotline-title">生命線服務專線：</span>
+        <a href="tel:1995" class="phone-link">1995</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

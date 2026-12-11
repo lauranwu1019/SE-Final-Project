@@ -1,0 +1,228 @@
+[
+  {
+    "id": "demo-1",
+    "name": "木嶼心理諮商所（示範）",
+    "practitioner": "林青（虛構心理師）",
+    "city": "臺北市",
+    "district": "大安區",
+    "address": "臺北市大安區・示範點位",
+    "phone": "",
+    "topics": [
+      "兒童與青少年",
+      "家庭與伴侶"
+    ],
+    "schools": [
+      "家庭系統"
+    ],
+    "lat": 25.026,
+    "lng": 121.544,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "家庭支持示範方案",
+      "level": "地方",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 8,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-2",
+    "name": "禾光心理諮商所（示範）",
+    "practitioner": "陳夏（虛構心理師）",
+    "city": "臺北市",
+    "district": "中山區",
+    "address": "臺北市中山區・示範點位",
+    "phone": "",
+    "topics": [
+      "兒童與青少年",
+      "情緒與壓力"
+    ],
+    "schools": [
+      "認知行為"
+    ],
+    "lat": 25.057,
+    "lng": 121.529,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "社區支持示範方案",
+      "level": "中央",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 2,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-3",
+    "name": "向晴心理諮商所（示範）",
+    "practitioner": "張禾（虛構心理師）",
+    "city": "臺北市",
+    "district": "大安區",
+    "address": "臺北市大安區・示範點位",
+    "phone": "",
+    "topics": [
+      "兒童與青少年"
+    ],
+    "schools": [
+      "人本取向"
+    ],
+    "lat": 25.031,
+    "lng": 121.535,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "家庭支持示範方案",
+      "level": "地方",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 0,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-4",
+    "name": "山雨心理諮商所（示範）",
+    "practitioner": "許安（虛構心理師）",
+    "city": "新北市",
+    "district": "板橋區",
+    "address": "新北市板橋區・示範點位",
+    "phone": "",
+    "topics": [
+      "家庭與伴侶"
+    ],
+    "schools": [
+      "家庭系統"
+    ],
+    "lat": 25.012,
+    "lng": 121.463,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "社區支持示範方案",
+      "level": "中央",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 7,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-5",
+    "name": "日和心理諮商所（示範）",
+    "practitioner": "王晴（虛構心理師）",
+    "city": "臺中市",
+    "district": "西區",
+    "address": "臺中市西區・示範點位",
+    "phone": "",
+    "topics": [
+      "創傷與復原"
+    ],
+    "schools": [
+      "認知行為"
+    ],
+    "lat": 24.14,
+    "lng": 120.66,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "家庭支持示範方案",
+      "level": "地方",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2026-01-01",
+      "remaining": 9,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-6",
+    "name": "映山心理諮商所（示範）",
+    "practitioner": "郭秋（虛構心理師）",
+    "city": "高雄市",
+    "district": "苓雅區",
+    "address": "高雄市苓雅區・示範點位",
+    "phone": "",
+    "topics": [
+      "成癮與身心"
+    ],
+    "schools": [
+      "人本取向"
+    ],
+    "lat": 22.626,
+    "lng": 120.312,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "社區支持示範方案",
+      "level": "中央",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": null,
+      "paused": false
+    }
+  },
+  {
+    "id": "demo-7",
+    "name": "木棉心理諮商所（示範）",
+    "practitioner": "江冬（虛構心理師）",
+    "city": "臺北市",
+    "district": "中正區",
+    "address": "臺北市中正區・示範點位",
+    "phone": "",
+    "topics": [
+      "情緒與壓力"
+    ],
+    "schools": [
+      "家庭系統"
+    ],
+    "lat": 25.032,
+    "lng": 121.519,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "家庭支持示範方案",
+      "level": "地方",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 12,
+      "paused": true
+    }
+  },
+  {
+    "id": "demo-8",
+    "name": "岸邊心理諮商所（示範）",
+    "practitioner": "沈白（虛構心理師）",
+    "city": "花蓮縣",
+    "district": "花蓮市",
+    "address": "花蓮縣花蓮市・示範點位",
+    "phone": "",
+    "topics": [
+      "創傷與復原"
+    ],
+    "schools": [
+      "認知行為"
+    ],
+    "lat": 23.987,
+    "lng": 121.601,
+    "sources": [],
+    "snapshot": "2026-12-08",
+    "program": {
+      "name": "社區支持示範方案",
+      "level": "中央",
+      "eligibility": "本課堂情境中的家庭與個人",
+      "start": "2025-01-01",
+      "end": "2099-12-31",
+      "remaining": 5,
+      "paused": false
+    }
+  }
+]

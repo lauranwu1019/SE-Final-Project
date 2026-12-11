@@ -1,0 +1,10 @@
+digraph G {graph [bgcolor="#fffefa",pad=".18",nodesep=".38",ranksep=".45",fontname="Noto Sans CJK TC"]; node [fontname="Noto Sans CJK TC",fontsize=12,shape=box,style="rounded,filled",color="#688477",fillcolor="#eff4eb",margin=".14,.08"]; edge [fontname="Noto Sans CJK TC",fontsize=10,color="#567467",arrowsize=.7];
+ rankdir=LR; user[label="求助民眾／照顧者",shape=ellipse]; sites[label="地方政府公開名冊"]; tile[label="OpenStreetMap 圖磚"];
+ subgraph cluster_sys { label="心徑 · 第一版";fontname="Noto Sans CJK TC"; color="#c7d3c1";
+ ui[label="React 民眾端
+引導詞表 · 本機收藏"];api[label="FastAPI
+搜尋 · 詳情 · 勘誤"];db[label="PostgreSQL + PostGIS
+兩區快照與收件紀錄",shape=cylinder]; cache[label="Redis
+短期查詢結果"]; imp[label="驗證與匯入指令"];ui->api[label="JSON"];api->db;api->cache;imp->db;}
+ user->ui;sites->imp[label="名冊快照"];ui->tile[label="開啟地圖時"];
+}

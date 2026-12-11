@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-07T18:07:39.401Z",
+  "workload": "4 warmed searches, 500 closed-loop users, full HTTP response on loopback",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "logicalCpus": 2,
+  "concurrency": 500,
+  "requests": 3000,
+  "failures": 0,
+  "p95Ms": 1342,
+  "elapsedSeconds": 7.36
+}
