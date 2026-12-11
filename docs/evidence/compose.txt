@@ -1,4 +1,4 @@
-NAME                 IMAGE                           COMMAND                  SERVICE   CREATED         STATUS                   PORTS
-mind-atlas-cache-1   redis:7-alpine                  "docker-entrypoint.s…"   cache     3 minutes ago   Up 2 minutes             6379/tcp
-mind-atlas-db-1      postgis/postgis:16-3.4-alpine   "docker-entrypoint.s…"   db        3 minutes ago   Up 2 minutes (healthy)   127.0.0.1:55433->5432/tcp
-mind-atlas-web-1     mind-atlas-web                  "uvicorn app.main:ap…"   web       2 minutes ago   Up 2 minutes             127.0.0.1:3000->3000/tcp
+NAME                      IMAGE                 COMMAND                  SERVICE   CREATED          STATUS                   PORTS
+mind-atlas-main-cache-1   redis:7-alpine        "docker-entrypoint.s…"   cache     2 hours ago      Up 2 hours               6379/tcp
+mind-atlas-main-db-1      postgres:16-alpine    "docker-entrypoint.s…"   db        4 seconds ago    Up 3 seconds (healthy)   127.0.0.1:55433->5432/tcp
+mind-atlas-main-web-1     mind-atlas-main-web   "uvicorn app.main:ap…"   web       15 seconds ago   Up 11 seconds            127.0.0.1:3000->3000/tcp

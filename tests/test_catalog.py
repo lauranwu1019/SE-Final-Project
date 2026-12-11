@@ -51,53 +51,47 @@ def test_dates(changes, status):
     assert quota(P | changes, DAY) == status
 
 
-@pytest.mark.parametrize(
-    "r,code",
-    [
-        (0, 400),
-        (1, 200),
-        (5, 200),
-        (6, 200),
-        (20, 200),
-        (21, 200),
-        (50, 200),
-        (51, 400),
-        (5.5, 400),
-    ],
-)
-def test_radius(r, code):
+@pytest.mark.parametrize("field,value", [
+    ("school", "人本取向"),
+    ("subsidy", "尚有名額"),
+    ("lat", "25.026"),
+    ("lng", "121.544"),
+    ("radiusKm", "5"),
+])
+def test_removed_filters(field, value):
     with httpx.Client(trust_env=False) as client:
         res = client.get(
             URL + "/resources/search",
-            params={"dataset": "demo", "lat": 25.026, "lng": 121.544, "radiusKm": r},
+            params={field: value},
         )
-    assert res.status_code == code
-    if code == 200:
-        assert res.json()["items"] and all(x["km"] <= r for x in res.json()["items"])
+    assert res.status_code == 400
 
 
 def test_contract():
     with httpx.Client(base_url=URL, trust_env=False) as client:
-        assert client.get("resources/search", params={"radiusKm": 1}).status_code == 400
         for bad in [
             {"page": 0},
             {"pageSize": 51},
             {"dataset": "invented"},
-            {"lng": 123},
         ]:
             assert client.get("resources/search", params=bad).status_code == 400
         assert client.get("resources/missing").status_code == 404
-        assert (
-            client.post(
-                "resources/demo-1/corrections",
-                json={"field": "地址", "description": " "},
-            ).status_code
-            == 400
-        )
+        assert client.post(
+            "resources/demo-1/corrections",
+            json={"field": "電話", "description": " "},
+        ).status_code == 400
+        assert client.post(
+            "resources/demo-1/corrections",
+            json={"field": "地址", "description": "請修正地址欄位"},
+        ).status_code == 400
         for dataset in ("official", "demo"):
             res = client.get("resources/search", params={"dataset": dataset}).json()
             assert res["totalCount"] and all(
                 x["id"].startswith(dataset + "-") for x in res["items"]
+            )
+            assert all(
+                not {"address", "lat", "lng", "km"} & item.keys()
+                for item in res["items"]
             )
 
 
@@ -107,23 +101,37 @@ def db():
         yield conn
 
 
+def test_location_data_removed(db):
+    columns = {
+        row[0]
+        for row in db.execute(
+            "SELECT column_name FROM information_schema.columns "
+            "WHERE table_name='resources'"
+        )
+    }
+    assert columns == {"id", "dataset", "payload"}
+    assert not db.execute(
+        "SELECT 1 FROM pg_extension WHERE extname='postgis'"
+    ).fetchone()
+    assert all(
+        not {"address", "lat", "lng"} & payload.keys()
+        for (payload,) in db.execute("SELECT payload FROM resources")
+    )
+
+
 @given(
     city=st.sampled_from(["", "臺北市", "新北市", "臺中市", "高雄市"]),
     topic=st.sampled_from(["", "家庭與伴侶", "兒童與青少年", "情緒與壓力"]),
-    subsidy=st.sampled_from(["", "中央", "地方", "有補助", "尚有名額"]),
+    method=st.sampled_from(["", "遊戲治療", "沙遊治療", "伴侶／婚姻諮商"]),
     size=st.integers(1, 8),
-    radius=st.integers(1, 50),
 )
 @settings(max_examples=1000, deadline=None, derandomize=True)
-def test_search_invariants(db, city, topic, subsidy, size, radius):
+def test_search_invariants(db, city, topic, method, size):
     c = Criteria(
         dataset="demo",
         city=city,
         pageSize=size,
-        subsidy=subsidy,
-        lat=25.026,
-        lng=121.544,
-        radiusKm=radius,
+        methods=[method] if method else [],
     )
     base = query_resources(db, c)
     strict = c.model_copy(update={"topics": [topic] if topic else []})
@@ -139,11 +147,9 @@ def test_search_invariants(db, city, topic, subsidy, size, radius):
     assert all(
         (not city or r["city"] == city)
         and (not topic or topic in r["topics"])
-        and r["km"] <= radius
+        and (not method or method in r["methods"])
         for r in full
     )
-    if subsidy == "尚有名額":
-        assert all(r["quota"] in ("即將額滿", "尚有名額") for r in full)
     pages = []
     for page in range(1, (len(full) + size - 1) // size + 1):
         chunk = select_page(narrow, strict.model_copy(update={"page": page}), DAY)
@@ -172,7 +178,7 @@ def test_correction_receipt(db):
     with httpx.Client(base_url=URL, trust_env=False) as client:
         response = client.post(
             "resources/demo-1/corrections",
-            json={"field": "地址", "description": "自動測試 " + ident},
+            json={"field": "電話", "description": "自動測試 " + ident},
         )
         assert response.status_code == 201
         row = db.execute(

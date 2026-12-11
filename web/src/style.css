@@ -284,19 +284,16 @@ h3 {
   margin: 0;
 }
 .sideHead h3,
-.address,
 .cardFoot small,
 footer span,
 .textBtn,
 .choice,
-.notice,
-.more {
+.notice {
   display: flex;
   align-items: center;
   gap: 6px;
 }
 .sideHead svg,
-.address svg,
 .cityTag svg,
 .iconButton svg {
   width: 17px;
@@ -361,13 +358,13 @@ legend {
   background: #365e4e;
   color: white;
 }
-.more {
-  padding: 12px 0;
-  width: 100%;
-  border-top: 1px solid #d9dfd3;
+.methodGroup {
+  margin: 8px 0;
 }
-.more span {
-  margin-left: auto;
+.methodGroup > strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
 }
 .resultBar {
   min-height: 48px;
@@ -382,7 +379,6 @@ legend {
 .muted,
 small,
 .resultBar small,
-.address,
 .filterNote {
   color: #526358;
 }
@@ -439,16 +435,6 @@ article {
   text-align: left;
   font: inherit;
 }
-.address {
-  align-items: flex-start;
-  font-size: 13px;
-  margin: 2px 0 12px;
-  line-height: 1.6;
-}
-.address svg {
-  margin-top: 2px;
-  width: 14px;
-}
 .cardTags span,
 .filterNote {
   font-size: 12px;
@@ -489,18 +475,6 @@ article {
   gap: 15px;
   justify-content: center;
   margin: 20px 0;
-}
-.map {
-  height: 340px;
-  border-radius: 12px;
-  border: 1px solid #d0d5cd;
-  margin-bottom: 16px;
-  z-index: 0;
-}
-.mapdot {
-  font-size: 23px;
-  color: #8b3e19;
-  text-shadow: 0 1px 2px white;
 }
 footer {
   border-top: 1px solid #d2d8cd;
@@ -546,6 +520,16 @@ dialog::backdrop {
 .modalBody li {
   margin-bottom: 8px;
 }
+.subsidyList li > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 14px;
+}
+.subsidyList li svg {
+  width: 15px;
+  height: 15px;
+}
 .modalBody .primary svg,
 .actions svg {
   width: 17px;
@@ -562,6 +546,54 @@ dialog::backdrop {
 }
 .choice {
   gap: 8px;
+}
+.guideSuggestion {
+  border-bottom: 1px solid #e0e4da;
+  padding: 8px 0;
+}
+.methodChoice {
+  margin-left: 22px;
+  flex-wrap: wrap;
+}
+.methodPlain {
+  flex-basis: 100%;
+  margin-left: 22px;
+}
+.guidePrograms {
+  background: #f1f2ea;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 15px 0;
+}
+.guidePrograms h3 {
+  margin-top: 0;
+}
+.guidePrograms ul {
+  margin-bottom: 0;
+}
+.subsidyList {
+  padding-left: 22px;
+}
+.subsidyList li {
+  border-bottom: 1px solid #e0e4da;
+  padding: 12px 0;
+}
+.subsidyList p {
+  margin: 5px 0;
+}
+.subsidyList li > a,
+.guidePrograms a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.subsidyList svg,
+.guidePrograms svg {
+  width: 15px;
+  height: 15px;
+}
+.audienceFilters {
+  margin: 16px 0;
 }
 .actions {
   gap: 10px;

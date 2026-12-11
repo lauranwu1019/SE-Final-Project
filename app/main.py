@@ -74,13 +74,9 @@ class Criteria(BaseModel):
     city: str = ""
     district: str = ""
     topics: list[str] = Field(default_factory=list, max_length=10)
-    school: str = ""
-    subsidy: Literal["", "中央", "地方", "有補助", "尚有名額"] = ""
-    lat: float | None = Field(default=None, ge=-90, le=90)
-    lng: float | None = Field(default=None, ge=-180, le=180)
-    radiusKm: int | None = Field(default=None, ge=1, le=50)
     page: int = Field(default=1, ge=1)
     pageSize: int = Field(default=8, ge=1, le=50)
+    methods: list[str] = Field(default_factory=list, max_length=20)
 
 
 def query_resources(conn, c):
@@ -95,74 +91,56 @@ def query_resources(conn, c):
             params.extend([field, value])
     for field, tags in [
         ("topics", c.topics),
-        ("schools", [c.school] if c.school else []),
+        ("methods", c.methods),
     ]:
         if tags:
             conditions.append("(payload->%s) ?& %s::text[]")
             params.extend([field, tags])
-    point = "ST_SetSRID(ST_MakePoint(%s,%s),4326)::geography"
-    distance = "NULL::float"
-    prefix = []
-    if c.lat is not None:
-        distance = f"ST_Distance(location,{point})/1000"
-        prefix = [c.lng, c.lat]
-        if c.radiusKm is not None:
-            conditions.append(f"ST_DWithin(location,{point},%s)")
-            params.extend([c.lng, c.lat, c.radiusKm * 1000])
     sql = (
-        "SELECT payload,"
-        + distance
-        + " AS km FROM resources WHERE "
+        "SELECT payload FROM resources WHERE "
         + " AND ".join(conditions)
-        + " ORDER BY km NULLS LAST, id"
+        + " ORDER BY id"
     )
-    return conn.execute(sql, prefix + params).fetchall()
+    return conn.execute(sql, params).fetchall()
 
 
 def select_page(rows, c, day):
     items = []
-    for item, km in rows:
+    for (item,) in rows:
         p = item["program"]
         status = quota(p, day)
-        if c.subsidy:
-            if not p or status in ("已過期", "未開始", "暫停受理"):
-                continue
-            if c.subsidy in ("地方", "中央") and p["level"] != c.subsidy:
-                continue
-            if c.subsidy == "尚有名額" and status not in ("即將額滿", "尚有名額"):
-                continue
         items.append(
-            dict(item, quota=status, km=round(km, 2) if km is not None else None)
+            dict(
+                item,
+                methods=item.get("methods", []),
+                quota=status,
+            )
         )
     start = (c.page - 1) * c.pageSize
     return {"totalCount": len(items), "items": items[start : start + c.pageSize]}
 
 
 def read_search(c: Criteria, day: str):
-    if (c.lat is None) != (c.lng is None) or (c.radiusKm is not None and c.lat is None):
-        raise HTTPException(400, "距離查詢需要完整定位座標")
     with pool.connection() as conn:
         revision = conn.execute(
             "SELECT revision FROM snapshots WHERE dataset=%s", (c.dataset,)
         ).fetchone()[0]
         key = sha256((str(revision) + day + c.model_dump_json()).encode()).hexdigest()
-        if c.lat is None:
-            try:
-                hit = cache.get(key)
-                if hit:
-                    return json.loads(hit)
-            except RedisError:
-                pass
-        result = select_page(query_resources(conn, c), c, day)
-    if c.lat is None:
         try:
-            cache.setex(key, 300, json.dumps(result, ensure_ascii=False))
+            hit = cache.get(key)
+            if hit:
+                return json.loads(hit)
         except RedisError:
             pass
+        result = select_page(query_resources(conn, c), c, day)
+    try:
+        cache.setex(key, 300, json.dumps(result, ensure_ascii=False))
+    except RedisError:
+        pass
     return result
 
 
-# Only cache public, coordinate-free lookups. Bound staleness after a snapshot swap.
+# Bound staleness after a snapshot swap.
 hot: OrderedDict[str, tuple[float, bytes]] = OrderedDict()
 locks = [asyncio.Lock() for _ in range(32)]
 
@@ -170,8 +148,6 @@ locks = [asyncio.Lock() for _ in range(32)]
 @app.get(API + "/resources/search")
 async def search(c: Annotated[Criteria, Query()]):
     day = today()
-    if c.lat is not None or c.lng is not None or c.radiusKm is not None:
-        return await run_in_threadpool(read_search, c, day)
     key = day + c.model_dump_json()
     async with locks[hash(key) % len(locks)]:
         item = hot.get(key)
@@ -212,12 +188,16 @@ def detail(ident: str):
         ).fetchone()
     if not row:
         raise HTTPException(404, "找不到這筆資源")
-    return dict(row[0], quota=quota(row[0]["program"], today()))
+    return dict(
+        row[0],
+        methods=row[0].get("methods", []),
+        quota=quota(row[0]["program"], today()),
+    )
 
 
 class Correction(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
-    field: Literal["地址", "電話", "專長", "補助", "其他"]
+    field: Literal["電話", "專長", "補助", "其他"]
     description: str = Field(min_length=2, max_length=600)
 
 

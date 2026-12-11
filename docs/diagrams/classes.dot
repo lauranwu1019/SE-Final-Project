@@ -1,5 +1,5 @@
 digraph G {graph [bgcolor="#fffefa",pad=".18",nodesep=".38",ranksep=".45",fontname="Noto Sans CJK TC"]; node [fontname="Noto Sans CJK TC",fontsize=12,shape=box,style="rounded,filled",color="#688477",fillcolor="#eff4eb",margin=".14,.08"]; edge [fontname="Noto Sans CJK TC",fontsize=10,color="#567467",arrowsize=.7];
- rankdir=LR; node [shape=record,style=filled]; criteria[label="{Criteria|dataset · city · district\ltopics · school · subsidy\llat · lng · radiusKm · page\l}"];
- entry[label="{Entry|id · name · city · district\lsources · snapshot · topics\lschools · lat · lng\l}"]; program[label="{Program|level · eligibility\lstart · end · paused\lremaining (0…999 或未知)\l}"];
+ rankdir=LR; node [shape=record,style=filled]; criteria[label="{Criteria|dataset · city · district\ltopics · methods · page\l}"];
+ entry[label="{Entry|id · name · city · district\lsources · snapshot · topics\lschools\lmethods · service · phone\l}"]; program[label="{Program|level · eligibility\lstart · end · paused\lremaining (0…999 或未知)\l}"];
  correction[label="{Correction|field · description\l}"];entry->program[dir=both,arrowtail=diamond,arrowhead=none,headlabel="0..1"];criteria->entry[style=dashed,label="篩選"];correction->entry[style=dashed,label="以識別碼回報"];
 }

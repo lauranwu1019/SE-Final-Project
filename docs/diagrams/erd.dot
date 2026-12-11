@@ -1,6 +1,6 @@
 digraph G {graph [bgcolor="#fffefa",pad=".18",nodesep=".38",ranksep=".45",fontname="Noto Sans CJK TC"]; node [fontname="Noto Sans CJK TC",fontsize=12,shape=box,style="rounded,filled",color="#688477",fillcolor="#eff4eb",margin=".14,.08"]; edge [fontname="Noto Sans CJK TC",fontsize=10,color="#567467",arrowsize=.7];
  rankdir=TB; node [shape=record,style=filled]; snap[label="{snapshots|PK dataset : text\lrevision : UUID\l}"];
- r[label="{resources|PK id : text\lFK dataset : text\lpayload : JSONB\llocation : geography(Point,4326)\l}"];
+ r[label="{resources|PK id : text\lFK dataset : text\lpayload : JSONB\l}"];
  c[label="{corrections|PK receipt : UUID\lresource_id · dataset · resource_name\lfield · description · created_at\l}"];
  snap->r[label="1 對多 · 實體外鍵"];r->c[style=dashed,label="1 對多 · 收件時複製識別資料"];
 }

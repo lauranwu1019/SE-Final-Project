@@ -5,17 +5,18 @@
     "practitioner": "林青（虛構心理師）",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區・示範點位",
     "phone": "",
     "topics": [
       "兒童與青少年",
       "家庭與伴侶"
     ],
+    "methods": [
+      "遊戲治療",
+      "家族治療"
+    ],
     "schools": [
       "家庭系統"
     ],
-    "lat": 25.026,
-    "lng": 121.544,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -34,17 +35,18 @@
     "practitioner": "陳夏（虛構心理師）",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區・示範點位",
     "phone": "",
     "topics": [
       "兒童與青少年",
       "情緒與壓力"
     ],
+    "methods": [
+      "遊戲治療",
+      "認知行為治療"
+    ],
     "schools": [
       "認知行為"
     ],
-    "lat": 25.057,
-    "lng": 121.529,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -63,16 +65,17 @@
     "practitioner": "張禾（虛構心理師）",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區・示範點位",
     "phone": "",
     "topics": [
       "兒童與青少年"
     ],
+    "methods": [
+      "遊戲治療",
+      "沙遊治療"
+    ],
     "schools": [
       "人本取向"
     ],
-    "lat": 25.031,
-    "lng": 121.535,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -91,16 +94,17 @@
     "practitioner": "許安（虛構心理師）",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區・示範點位",
     "phone": "",
     "topics": [
       "家庭與伴侶"
     ],
+    "methods": [
+      "伴侶／婚姻諮商",
+      "家族治療"
+    ],
     "schools": [
       "家庭系統"
     ],
-    "lat": 25.012,
-    "lng": 121.463,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -119,7 +123,6 @@
     "practitioner": "王晴（虛構心理師）",
     "city": "臺中市",
     "district": "西區",
-    "address": "臺中市西區・示範點位",
     "phone": "",
     "topics": [
       "創傷與復原"
@@ -127,8 +130,6 @@
     "schools": [
       "認知行為"
     ],
-    "lat": 24.14,
-    "lng": 120.66,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -147,7 +148,6 @@
     "practitioner": "郭秋（虛構心理師）",
     "city": "高雄市",
     "district": "苓雅區",
-    "address": "高雄市苓雅區・示範點位",
     "phone": "",
     "topics": [
       "成癮與身心"
@@ -155,8 +155,6 @@
     "schools": [
       "人本取向"
     ],
-    "lat": 22.626,
-    "lng": 120.312,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -175,16 +173,16 @@
     "practitioner": "江冬（虛構心理師）",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區・示範點位",
     "phone": "",
     "topics": [
       "情緒與壓力"
     ],
+    "methods": [
+      "認知行為治療"
+    ],
     "schools": [
       "家庭系統"
     ],
-    "lat": 25.032,
-    "lng": 121.519,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {
@@ -203,7 +201,6 @@
     "practitioner": "沈白（虛構心理師）",
     "city": "花蓮縣",
     "district": "花蓮市",
-    "address": "花蓮縣花蓮市・示範點位",
     "phone": "",
     "topics": [
       "創傷與復原"
@@ -211,8 +208,6 @@
     "schools": [
       "認知行為"
     ],
-    "lat": 23.987,
-    "lng": 121.601,
     "sources": [],
     "snapshot": "2026-12-08",
     "program": {

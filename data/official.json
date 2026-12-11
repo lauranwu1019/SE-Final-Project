@@ -4,931 +4,930 @@
     "name": "嘉誼心理治療所",
     "city": "新北市",
     "district": "三峽區",
-    "address": "新北市三峽區復興路59號2樓",
     "phone": "0962-035-930",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-58e9251a6c2bd247",
     "name": "夢屋心理治療所",
     "city": "新北市",
     "district": "三峽區",
-    "address": "新北市三峽區大義路19號1樓、2樓",
     "phone": "0922-999-491",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-7e8ab0578b72bf2d",
     "name": "轉化心理諮商所",
     "city": "新北市",
     "district": "三峽區",
-    "address": "新北市三峽區大義路189號4樓之2",
     "phone": "0908-078-921",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-ec0a1bd973eb14b4",
     "name": "佳好+good心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區光復路一段70號4樓",
     "phone": "02-85122660",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-05fd5c8685f3d416",
     "name": "喜樂心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區重陽路四段42號2樓",
     "phone": "02-29810715",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-53ae6a3152f16c1d",
     "name": "好安心蘆洲心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區集仁街158號",
     "phone": "(02)2855-9478",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-4a10c59ce8faf7c6",
     "name": "好日子心理治療所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區正義北路227號2樓",
     "phone": "0978-150-785",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-25a4f374f6a1c4d6",
     "name": "方煦心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區重陽路一段89號6樓之5",
     "phone": "02-89853002",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-ed4a74f7603a3251",
     "name": "沐昕心理治療所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區三光街30巷10號",
     "phone": "0909-270-237",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-cdff508c7eb4d607",
     "name": "雨止晴拾心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區仁美街108巷25號1樓",
     "phone": "02-7751-8779",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-4b75e92e6a7ebd23",
     "name": "點心語心理諮商所",
     "city": "新北市",
     "district": "三重區",
-    "address": "新北市三重區重新路四段53號11樓",
     "phone": "(02)2976-2935",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-2b85ec86cbb9ab2b",
     "name": "善言心理治療所",
     "city": "新北市",
     "district": "中和區",
-    "address": "新北市中和區中正路62之2號2樓",
     "phone": "0916-007-525",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-a68d8a3541d29583",
     "name": "米露谷心理治療所",
     "city": "新北市",
     "district": "中和區",
-    "address": "新北市中和區連城里連勝街28號2樓",
     "phone": "(02)8245-8820",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e4d165d501485267",
     "name": "蛹之生生不息心理諮商所",
     "city": "新北市",
     "district": "中和區",
-    "address": "新北市中和區中安街178巷18弄25號1樓",
     "phone": "0968-070-620",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-2b8c2e1971d045a4",
     "name": "象家園心理諮商所",
     "city": "新北市",
     "district": "中和區",
-    "address": "新北市中和區南山路205號1樓",
     "phone": "(02)2242-5862",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-b68691853f18fc28",
     "name": "理馨心理諮商所",
     "city": "新北市",
     "district": "土城區",
-    "address": "新北市土城區永安街103號5樓",
     "phone": "0918-820-790",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e756fc941770f86d",
     "name": "南方心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區永新街30號3樓",
     "phone": "02-2916-0135",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-ba58b0006ca12062",
     "name": "古意心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區建國路12之2號2樓",
     "phone": "0909-040-996",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-a3101c8866e46322",
     "name": "大山心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區民權路41號5樓",
     "phone": "0975-502-965",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-280dbca6b7442f20",
     "name": "小漁村心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區三民路65號2樓",
     "phone": "(02)8914-7484",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e4e6e1584e265c8e",
     "name": "沐居心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區中央七街67號1樓",
     "phone": "0910-752-203",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-db3653217eb26e45",
     "name": "沐樂心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區二十張路33巷2弄3號1樓",
     "phone": "(02)2915-0060",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-9ddb045c7ba07b05",
     "name": "澄舟心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區中興路二段25號2樓之1",
     "phone": "(02)66272827",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-2e7e60f2ffe47060",
     "name": "知芯新店心理治療所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區北新路二段177之3號4樓",
     "phone": "02-89145945",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-fc96a1c2143f860b",
     "name": "米露谷新店心理治療所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區民權路77號9樓",
     "phone": "02-2918-6620",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-cebf107ff2624d6c",
     "name": "芸光心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區北新路一段337號2樓",
     "phone": "(02)29143527",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-6fc92627baaca49c",
     "name": "荷光心理諮商所",
     "city": "新北市",
     "district": "新店區",
-    "address": "新北市新店區中華路60巷2弄3號3樓",
     "phone": "(02)29181060",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-dd9016ada4d81702",
     "name": "五守心理治療所",
     "city": "新北市",
     "district": "新莊區",
-    "address": "新北市新莊區中港路五守新村35巷2號3樓",
     "phone": "0910-363-691",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-a5ee7c9ec4d8a62a",
     "name": "好安心心理治療所",
     "city": "新北市",
     "district": "新莊區",
-    "address": "新北市新莊區中平路377巷43號",
     "phone": "0986-306-180",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0bc7ad70eeee0d7a",
     "name": "明心心理治療所",
     "city": "新北市",
     "district": "新莊區",
-    "address": "新北市新莊區新知一路69號9樓",
     "phone": "0908-512-165",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-569745c9ce45acf8",
     "name": "暖丘心理諮商所",
     "city": "新北市",
     "district": "新莊區",
-    "address": "新北市新莊區中平路396號4樓",
     "phone": "(02)6604-0396",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-7c59fef1e1d0cdf6",
     "name": "漱心坊心理治療所",
     "city": "新北市",
     "district": "新莊區",
-    "address": "新北市新莊區明中街28號1樓",
     "phone": "(02)89914930",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-bd2b60d785ed17aa",
     "name": "同在心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區新民街27號7樓",
     "phone": "0905-168-815",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0be5449c2f92d458",
     "name": "同心心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段188巷18號2樓",
     "phone": "0905-919-815",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-6c62e4828f1410d7",
     "name": "回家心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區華江一路608號7樓",
     "phone": "0912-608-017",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-796ba390e42a9a91",
     "name": "在路上心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段219之4號2樓",
     "phone": "0933-368-017",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-53ba228798ea2f8e",
     "name": "心語心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區莒光路39巷10號4樓",
     "phone": "(02)2250-0002",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-94a954ec5088db8b",
     "name": "悅現心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路二段182巷1弄15號2樓",
     "phone": "02-22556580",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-4aaac6364563a7d0",
     "name": "悠幼心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區板新路85號2樓",
     "phone": "0939-907-194",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-35a72fe342f51066",
     "name": "愛芮思心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區中正路275巷3弄9之1號2樓",
     "phone": "0972-755-112",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e052bab5cae7ed72",
     "name": "拾心心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區縣民大道一段104號2樓",
     "phone": "0933-643-645",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0a41aeac61d7e91c",
     "name": "星嶼心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段145號6樓之5",
     "phone": "02-2969-9307",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0f0d65e8e8f2f3a5",
     "name": "板橋小宅心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區介壽街84巷3號2樓、4樓",
     "phone": "0906-843-319",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-8556026db099cd30",
     "name": "步步心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區中山路一段1號20樓",
     "phone": "0900-171-611",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-c28d8d4fc4725a0c",
     "name": "知芯心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區館前東路22號6樓",
     "phone": "02-29528180",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e6f753f8c8636271",
     "name": "知芯板橋心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區四川路一段23號5樓之1",
     "phone": "02-29520505",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-646e8e1d8fd0f0cc",
     "name": "米露谷板橋兒青暨育才中心心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段135號6樓",
     "phone": "(02)2272-7336",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-88275523a208dbfa",
     "name": "米露谷板橋心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段147號7樓之2",
     "phone": "0911-785-579",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-067d8ff0e17e4763",
     "name": "蛹之生心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路一段46巷38號1樓",
     "phone": "0968-070-620",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-54821b0da1d7ebf3",
     "name": "青禾心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區三民路二段38號3樓之1",
     "phone": "0966-197-367",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-c5c347b7f8ee5b87",
     "name": "養心軒心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區館前東路116號2樓之4",
     "phone": "(02)2956-1969",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-449db65a62f1acd4",
     "name": "馨動心理治療所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區文化路二段182巷3弄33號5樓",
     "phone": "(02)2255-9080",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0ce67c2b31c32445",
     "name": "點亮心燈板橋心理諮商所",
     "city": "新北市",
     "district": "板橋區",
-    "address": "新北市板橋區重慶路69巷16號2樓",
     "phone": "(02)23951260",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-12cbb9c06e0c537e",
     "name": "予諾心理諮商所",
     "city": "新北市",
     "district": "林口區",
-    "address": "新北市林口區公園路129號",
     "phone": "0930-280-843",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-39f0d4b4b2271e2f",
     "name": "家好心理諮商所",
     "city": "新北市",
     "district": "林口區",
-    "address": "新北市林口區仁愛路二段502號2樓之3",
     "phone": "0958-427-105",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-68cb96d5121c14f8",
     "name": "緩緩心林心理治療所",
     "city": "新北市",
     "district": "林口區",
-    "address": "新北市林口區文化北路一段288號",
     "phone": "0978-375-884",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-4f02fd7c290132c0",
     "name": "覓心理諮商所",
     "city": "新北市",
     "district": "林口區",
-    "address": "新北市林口區仁愛二路77號1樓",
     "phone": "0933-130-093",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-9894c2dacfb6f587",
     "name": "心之間心理治療所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區竹林路66巷15之3號",
     "phone": "(02)8921-9228",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-6a90cdfd14e973d6",
     "name": "擁抱雙和心理諮商所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區中和路343號12樓及12樓之2",
     "phone": "02-29222234",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-a865c19311b57e7a",
     "name": "沛智心理治療所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區福和路229之1號2樓",
     "phone": "(02)29289399",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-da4fdeda7041a942",
     "name": "湛藍心理諮商所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區中和路345號7樓之2",
     "phone": "0939-029-575",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-5d6d917d2cf7a0fe",
     "name": "谷得心理治療所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區水源街45巷10號1樓",
     "phone": "0979-687-731",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-b7137fffa29b5d03",
     "name": "頂溪心理諮商所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區竹林路21號3F",
     "phone": "0919-227-275",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-d78c6e0084b100f6",
     "name": "養心心理治療所",
     "city": "新北市",
     "district": "永和區",
-    "address": "新北市永和區博愛街10號1樓",
     "phone": "(02)89253044",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-5a4ba50463dfc09d",
     "name": "沐心心理諮商所",
     "city": "新北市",
     "district": "淡水區",
-    "address": "新北市淡水區淡金路63號9樓",
     "phone": "0920-921-011",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-e3f06e3c5fd66308",
     "name": "語境心理諮商所",
     "city": "新北市",
     "district": "淡水區",
-    "address": "新北市淡水區平遠街1之7號1樓",
     "phone": "0966-030-676",
     "sources": [
       "https://data.gov.tw/dataset/123914"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0c4ea143747d748e",
     "name": "一二心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區南京東路2段176號11樓",
     "phone": "0932151618",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -936,14 +935,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-0a045172e1454899",
     "name": "以賽亞心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區吉林路231號3樓",
     "phone": "0933569611",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -951,14 +950,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ea795d32e7abaf05",
     "name": "元思心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區中山北路2段99號3樓之1",
     "phone": "(02)2567-7795",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -966,14 +965,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-a34d2a5aecb22a4a",
     "name": "初色心理治療所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區吉林路24號10樓、10樓之1",
     "phone": "(02)25210212",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -981,14 +980,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-e14c0c695f25f864",
     "name": "天光心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區集英里天祥路22號2樓",
     "phone": "(02)2511-7403",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -996,14 +995,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-c05aa1b5e3b37e70",
     "name": "綻芯心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區復興北路280巷2號3樓",
     "phone": "(02)25016199",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1011,14 +1010,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-28ccb1b4cdc41eba",
     "name": "蘇予昕心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區敬業一路128巷39號4F之2及3樓之\n1",
     "phone": "0988021409",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1026,14 +1025,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ca9ea8d14aab62bb",
     "name": "蘊寬心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區松江路206號9樓之1",
     "phone": "0910201093",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1041,14 +1040,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-67efe6c0ec66abf6",
     "name": "馨培心理治療所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區10448民生西路16號3樓之2",
     "phone": "0928168105",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1056,14 +1055,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-c75ee5278b96e439",
     "name": "麥思心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區江山里復興北路280巷10弄1號",
     "phone": "0965-544-040",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1071,14 +1070,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-3384a4f1961033d0",
     "name": "點亮心燈諮商中心心理諮商所",
     "city": "臺北市",
     "district": "中山區",
-    "address": "臺北市中山區松江路289-910號",
     "phone": "0968138838",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1086,14 +1085,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-994bd4aaa430d529",
     "name": "冬青心理治療所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區中山北路1段2號6樓之6",
     "phone": "(02)23882552",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1101,14 +1100,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-d0141d847fed6085",
     "name": "初衷心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區衡陽路85號4樓之5",
     "phone": "(02)23312800",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1116,14 +1115,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-64aeb0caf208a052",
     "name": "心晨心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區河堤里金門街15號3樓",
     "phone": "(02)2365-0521",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1131,14 +1130,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-d76377ff0d9c197e",
     "name": "心曦心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區頂東里南昌路二段206號7樓",
     "phone": "02-23675018",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1146,14 +1145,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-586dafe38b0dad24",
     "name": "擁抱心理博愛館心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區博愛路76號10樓之2",
     "phone": "0908316621",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1161,14 +1160,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-229978e91eff9e31",
     "name": "昕安心理治療所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區南福里南昌路二段31號7樓-1",
     "phone": "0909-060-931",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1176,14 +1175,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-f2a32bf240cc4bea",
     "name": "暖心全人諮商中心心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區羅斯福路2段198號6樓之5",
     "phone": "(02)23661099",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1191,14 +1190,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-164944fc59b5640b",
     "name": "癌症希望基金會附設心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區梅花里八德路一段46號4樓",
     "phone": "(02)3322-6287#288",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1206,14 +1205,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-95006e84fa77b713",
     "name": "華心諮商中心心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區光復里博愛路76號3樓-2",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1221,14 +1220,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-06adb4844ee5cdf0",
     "name": "諦聽心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區重慶南路1段121號7樓之6",
     "phone": "935338607",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1236,14 +1235,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-e6d36bcd39c81e92",
     "name": "過好生活心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區光復里重慶南路一段10號9樓之6",
     "phone": "02-2361-0028",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1251,14 +1250,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-2792035b7d4eb9f2",
     "name": "開心心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區杭州南路1段131巷35-1號",
     "phone": "971252866",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1266,14 +1265,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-7529a0ef9536046c",
     "name": "點晴心理諮商所",
     "city": "臺北市",
     "district": "中正區",
-    "address": "臺北市中正區寧波西街87號7樓之2",
     "phone": "0976710756",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1281,14 +1280,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-33a4a2819bdc31a0",
     "name": "時光心理治療所",
     "city": "臺北市",
     "district": "信義區",
-    "address": "臺北市信義區廣居里忠孝東路五段372巷27弄4號2樓",
     "phone": "0965-232-737",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1296,14 +1295,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-6389a91bc0ecc43c",
     "name": "荳點心理諮商所",
     "city": "臺北市",
     "district": "信義區",
-    "address": "臺北市信義區基隆路1段149號12樓之2",
     "phone": "0965-711-589",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1311,14 +1310,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-1529fe648f0dc501",
     "name": "如初薩提爾心理諮商所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區內湖路一段607號2樓",
     "phone": "(02)7751-6076",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1326,14 +1325,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-6b89aa9cdba83451",
     "name": "擁抱心理諮商所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區成功路四段32號4樓",
     "phone": "0908316621",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1341,14 +1340,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-02cc39675e8e9041",
     "name": "暮思心理治療所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區五分里安康路261巷7號1樓",
     "phone": "(02)6604-0477",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1356,14 +1355,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-45e595ad779cf742",
     "name": "沐云心理諮商所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區成功路四段30巷49號2樓",
     "phone": "0910927995",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1371,14 +1370,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-42a0f04f0c449774",
     "name": "螺旋梯心理諮商所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區五分里安康路261巷7號1樓",
     "phone": "(02)26309650",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1386,14 +1385,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-dac6a98c7bc29b52",
     "name": "詠安心理諮商所",
     "city": "臺北市",
     "district": "內湖區",
-    "address": "臺北市內湖區港華街57號",
     "phone": "(02)26276655",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1401,14 +1400,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-31fefe9545ca9d88",
     "name": "天母愛舒眠心理治療所",
     "city": "臺北市",
     "district": "北投區",
-    "address": "臺北市北投區石牌路一段71巷3弄3號1樓",
     "phone": "(02)28229183",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1416,14 +1415,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-666676591b6f52cd",
     "name": "思塾心理諮商所",
     "city": "臺北市",
     "district": "士林區",
-    "address": "臺北市士林區德行西路87號2F",
     "phone": "0958156381",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1431,14 +1430,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-cbae441ca3eb7c78",
     "name": "我的心理諮商所",
     "city": "臺北市",
     "district": "士林區",
-    "address": "臺北市士林區中山北路7段141巷5號4樓",
     "phone": "0970608189",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1446,14 +1445,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-633aad219c90a32a",
     "name": "沐昕天母心理治療所",
     "city": "臺北市",
     "district": "士林區",
-    "address": "臺北市士林區德行東路190巷31弄6號",
     "phone": "0909270237",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1461,14 +1460,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-bcbfab9fe6206c38",
     "name": "用心說心理治療所",
     "city": "臺北市",
     "district": "士林區",
-    "address": "臺北市士林區福國路56巷17號1樓",
     "phone": "0970570224",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1476,14 +1475,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-b33af5ca671ade1f",
     "name": "芯語心理治療所",
     "city": "臺北市",
     "district": "士林區",
-    "address": "臺北市士林區德行西路93巷2弄9號",
     "phone": "0909606383",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1491,14 +1490,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-1d105bd02b1876a8",
     "name": "人生設計心理諮商所",
     "city": "臺北市",
     "district": "大同區",
-    "address": "臺北市大同區南京西路41號8樓之2",
     "phone": "0983580856",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1506,14 +1505,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-6f4b30633c6a2d15",
     "name": "宇聯心理治療所",
     "city": "臺北市",
     "district": "大同區",
-    "address": "臺北市大同區承德路2段75巷5號1樓",
     "phone": "(02)25565235",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1521,14 +1520,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-a2af1e646368efcc",
     "name": "中崙諮商中心心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路3段54號4樓之1",
     "phone": "(02)27319731",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1536,14 +1535,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-407d83af9fda89ee",
     "name": "伴旅心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路三段136號7樓之3",
     "phone": "(02)27318180",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1551,14 +1550,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-81fdaf100c89bd79",
     "name": "初和心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路4段155號8樓",
     "phone": "(02)27013392",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1566,14 +1565,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-78caa4cefb30dd57",
     "name": "力人心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區復興南路2段139號10樓",
     "phone": "(02)27081412",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1581,14 +1580,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-69df54ced4cc6cf0",
     "name": "啟宗心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區東豐街7號5樓之2",
     "phone": "(02)23254066",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1596,14 +1595,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-77244bc8e14117d8",
     "name": "國立臺北教育大學心理諮商暨健康促進研究中心芳蘭心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區和平東路2段134之18號",
     "phone": "(02)27321104",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1611,14 +1610,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ac14a73e384e3d6e",
     "name": "國立臺灣師範大學社區諮商中心心田心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區青田街5巷16號",
     "phone": "(02)23914212",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1626,14 +1625,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-d8f9469aaf94934f",
     "name": "張老師基金會台北心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區錦華里和平東路一段77號4 樓",
     "phone": "(02)2532-6180",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1641,14 +1640,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-7c6fae835c9f0124",
     "name": "心園心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路三段106號8樓之6",
     "phone": "(02)27015095",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1656,14 +1655,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-bdff93fee3e44f0a",
     "name": "心寓心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區羅斯福路3段61號2樓",
     "phone": "0910080536",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1671,14 +1670,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-0a20ae3e6f77deaf",
     "name": "拉第石心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區新生南路一段103巷9之1號1樓、9號6樓",
     "phone": "(02)27527588",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1686,14 +1685,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-068de009bdbbae8c",
     "name": "新識康心身健康中心心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區敦化南路1段192號7樓之3",
     "phone": "(02)2721-8900",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1701,14 +1700,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-649129f6feac68ea",
     "name": "日好心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區敦化南路2段59號7樓之1",
     "phone": "0979659938",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1716,14 +1715,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-5aaff4894b09a71d",
     "name": "晴韻心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路4段59號10樓之1",
     "phone": "0919-010-865",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1731,14 +1730,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-645b6f9e3bc954a6",
     "name": "格桑美度心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區東豐街7號14樓",
     "phone": "(02)27095598",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1746,14 +1745,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-e8514beb166fa36f",
     "name": "格瑞思心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路四段265巷21弄26號",
     "phone": "(02)23254648",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1761,14 +1760,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-504d92e41b60a4a9",
     "name": "毛蟲藝術心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路3段202號6樓之1",
     "phone": "(02)27551338",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1776,14 +1775,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-e0e35d5315dd21da",
     "name": "沐寬心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路4段76號10樓之2",
     "phone": "(02)2750-0079",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1791,14 +1790,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-fe13294435b66fb4",
     "name": "淨開心心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區和平東路1段218號5樓之1",
     "phone": "(02)23660060",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1806,14 +1805,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ba54ecd3691d9e37",
     "name": "特殊情緒心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區復興南路1段380號3樓",
     "phone": "(02)23250206",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1821,14 +1820,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-07253747623fdb63",
     "name": "璞成心遇空間心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區古莊里羅斯福路二段93號24樓之1",
     "phone": "(02)2553-3882",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1836,14 +1835,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-efa5ad556e32f95d",
     "name": "盼心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區四維路198巷38弄11號3樓",
     "phone": "(02)27011116",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1851,14 +1850,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-e84a626dbf252765",
     "name": "看見心理忠孝心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路三段305號5樓",
     "phone": "(02)27751051",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1866,14 +1865,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-3ef15ff089b2ee85",
     "name": "看見心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路3段305號5樓之2",
     "phone": "0902109885",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1881,14 +1880,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ca9fc0c91a259631",
     "name": "福樂心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路4段58號12樓之3",
     "phone": "0919517774",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1896,14 +1895,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-484b6a8e2df16397",
     "name": "立翎心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區忠孝東路4段183號3樓之6",
     "phone": "(02)27790757",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1911,14 +1910,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-569a2cb29677f1a0",
     "name": "童伴心理治療所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路3段190號6樓",
     "phone": "(02)27555429",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1926,14 +1925,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-06c034a3330e0d37",
     "name": "綻芯安和心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區信義路四段187號7樓",
     "phone": "(02)27010030",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1941,14 +1940,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-028dba8ecf3c2d8e",
     "name": "聯合心理諮商所",
     "city": "臺北市",
     "district": "大安區",
-    "address": "臺北市大安區正聲里光復南路346巷23號4F",
     "phone": "(02)2776-6200",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1956,14 +1955,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-7dd2b62fa94fcd1f",
     "name": "依懷心理諮商所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區羅斯福路6段297號6樓",
     "phone": "0921107383",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1971,14 +1970,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ae89e3fdf6b9c173",
     "name": "利伯他茲心理諮商所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區木柵路二段62號2樓",
     "phone": "(02)29361183",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -1986,14 +1985,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-ec43608ac101a536",
     "name": "國立政治大學教育學院社區心理諮商發展中心道南心理治療所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區萬興里新光路一段25巷28號",
     "phone": "(02)8237-7437",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2001,14 +2000,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-2778fe221cb55846",
     "name": "島語心理諮商所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區萬隆里羅斯福路六段10號4樓之2",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2016,14 +2015,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-5a1eade86f2c5cec",
     "name": "拾月拾日心理治療所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區羅斯福路6段391號2樓",
     "phone": "0919591010",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2031,14 +2030,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-8b23b87b8f22006f",
     "name": "穀雨心理治療所",
     "city": "臺北市",
     "district": "文山區",
-    "address": "臺北市文山區萬隆里萬隆街6-2號1樓",
     "phone": "(02)2932-5020",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2046,14 +2045,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-b1f3eb98a1336cf4",
     "name": "劉玉文心理諮商所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區延吉街30巷7號3樓",
     "phone": "0922423475",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2061,14 +2060,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-a26d7dd3ce48c0db",
     "name": "愛牽手心理諮商所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區慈祐里八德路四段666號6 樓 之 1",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2076,14 +2075,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-05feb4355c568d29",
     "name": "我們心理諮商所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區南京東路五段154號9樓",
     "phone": "0979796896",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2091,14 +2090,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-73d74fca50bef3e9",
     "name": "聊聊心理治療所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區八德路3段106巷67號1樓",
     "phone": "(02)25798519",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2106,14 +2105,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-c09604d9ea4ab348",
     "name": "象家園心理諮商所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區民生東路5段69巷25號1樓",
     "phone": "(02)27650285",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2121,14 +2120,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-0d155da50e52301b",
     "name": "財團法人加惠文教基金會附設心理諮商所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區復興北路181號7樓之5",
     "phone": "(02)25582771",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2136,14 +2135,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-268c410c6d457de2",
     "name": "賦能心理治療所",
     "city": "臺北市",
     "district": "松山區",
-    "address": "臺北市松山區民生東路5段202之3號1樓",
     "phone": "(02)27680668",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2151,14 +2150,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-5819cead6ab9cb83",
     "name": "哈米思心理諮商所",
     "city": "臺北市",
     "district": "萬華區",
-    "address": "臺北市萬華區柳州街6號4樓",
     "phone": "02-23820667",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2166,14 +2165,14 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-f02f9fa232ace7b9",
     "name": "季遇心理諮商所",
     "city": "臺北市",
     "district": "萬華區",
-    "address": "臺北市萬華區仁德里桂林路26號2樓之2",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/160596"
@@ -2181,84 +2180,84 @@
     "snapshot": "2026-12-08",
     "topics": [],
     "schools": [],
-    "remote": true
+    "remote": true,
+    "methods": []
   },
   {
     "id": "official-802eff0551d8cd2c",
     "name": "度情心理諮商所",
     "city": "苗栗縣",
     "district": "後龍鎮",
-    "address": "苗栗縣後龍鎮新東路 426 號",
     "phone": "037-728869",
     "sources": [
       "https://data.gov.tw/dataset/173118"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-f33c508fb1f9bf96",
     "name": "我時心理諮商所",
     "city": "苗栗縣",
     "district": "竹南鎮",
-    "address": "苗栗縣竹南鎮佳興里 23 鄰環市路 3 段 580 號 1 樓",
     "phone": "037-620780",
     "sources": [
       "https://data.gov.tw/dataset/173118"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-bbf46fbc93b6d012",
     "name": "謐境心理治療所",
     "city": "苗栗縣",
     "district": "苗栗市",
-    "address": "苗栗縣苗栗市中山路398號1樓",
     "phone": "037-377567",
     "sources": [
       "https://data.gov.tw/dataset/173118"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-2a9d05e95081b4ac",
     "name": "小巷子心理治療所",
     "city": "苗栗縣",
     "district": "頭份市",
-    "address": "苗栗縣頭份市忠孝里長安街 45 之 1 號",
     "phone": "037-598590",
     "sources": [
       "https://data.gov.tw/dataset/173118"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-983a412b4082815e",
     "name": "逍遙心理諮商所",
     "city": "苗栗縣",
     "district": "頭份市",
-    "address": "苗栗縣頭份市斗煥里 11 鄰群英路 85 巷 1 號",
     "phone": "03-5729385",
     "sources": [
       "https://data.gov.tw/dataset/173118"
     ],
     "snapshot": "2026-12-08",
     "topics": [],
-    "schools": []
+    "schools": [],
+    "methods": []
   },
   {
     "id": "official-0b09c5f4cb6c38ee",
     "name": "大觀心理治療所",
     "city": "高雄市",
     "district": "三民區",
-    "address": "高雄市三民區水源路18號7樓之1",
     "phone": "(07)3850381",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2266,40 +2265,40 @@
     "snapshot": "2026-12-08",
     "topics": [
       "兒童與青少年",
+      "睡眠",
       "情緒與壓力",
       "成癮與身心"
     ],
     "schools": [],
-    "lat": 22.635434,
-    "lng": 120.342176,
-    "service": "兒童與青少年的妥瑞氏症、過動、自閉、亞斯伯格症、情緒障礙、電腦成癮症。成人的憂鬱、焦慮、恐慌、畏懼、失眠、強迫、妄想、自傷等狀況"
+    "service": "兒童與青少年的妥瑞氏症、過動、自閉、亞斯伯格症、情緒障礙、電腦成癮症。成人的憂鬱、焦慮、恐慌、畏懼、失眠、強迫、妄想、自傷等狀況",
+    "methods": []
   },
   {
     "id": "official-de4e5474a2d79a4b",
     "name": "綠野仙蹤心理諮商所",
     "city": "高雄市",
     "district": "左營區",
-    "address": "高雄市左營區裕誠路188號2樓",
     "phone": "(07)5508216",
     "sources": [
       "https://data.gov.tw/dataset/43827"
     ],
     "snapshot": "2026-12-08",
     "topics": [
+      "兒童與青少年",
       "家庭與伴侶",
       "情緒與壓力"
     ],
     "schools": [],
-    "lat": 22.6644911,
-    "lng": 120.3108178,
-    "service": "針對情緒障礙、人際困擾、學習困擾、哀傷與失落、過動、緘默、焦慮、憂鬱等，提供親子諮商、個別諮商、團體諮商、親職諮詢、伴侶與家族治療。，週一至週五13:0021:00"
+    "service": "針對情緒障礙、人際困擾、學習困擾、哀傷與失落、過動、緘默、焦慮、憂鬱等，提供親子諮商、個別諮商、團體諮商、親職諮詢、伴侶與家族治療。，週一至週五13:0021:00",
+    "methods": [
+      "家族治療"
+    ]
   },
   {
     "id": "official-894913f7ad8018f2",
     "name": "芯耕圓心理諮商所",
     "city": "高雄市",
     "district": "左營區",
-    "address": "高雄市左營區至聖路312號17樓之3",
     "phone": "(07)5567315",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2312,16 +2311,17 @@
       "創傷與復原"
     ],
     "schools": [],
-    "lat": 22.6597435,
-    "lng": 120.303348,
-    "service": "人際溝通、兩性相處、生涯規劃、心理測驗、家庭諮商、親子互動、團體諮商、專業講座/研習、兒童遊戲治療、青少年諮商、情緒與壓力調適、焦慮憂鬱、心理創傷復原、特殊教育諮詢，週一、三、五10:3021:30週二、四10:3017:30週六13:3021:30"
+    "service": "人際溝通、兩性相處、生涯規劃、心理測驗、家庭諮商、親子互動、團體諮商、專業講座/研習、兒童遊戲治療、青少年諮商、情緒與壓力調適、焦慮憂鬱、心理創傷復原、特殊教育諮詢，週一、三、五10:3021:30週二、四10:3017:30週六13:3021:30",
+    "methods": [
+      "遊戲治療",
+      "家族治療"
+    ]
   },
   {
     "id": "official-e4c799160e71fb94",
     "name": "繪星心理治療所",
     "city": "高雄市",
     "district": "新興區",
-    "address": "高雄市新興區八德一路212號2樓",
     "phone": "(07)2362583",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2331,16 +2331,14 @@
       "兒童與青少年"
     ],
     "schools": [],
-    "lat": 22.635743,
-    "lng": 120.3076419,
-    "service": "心理困擾處理兒童、青少年、成人、老人心理困擾諮詢"
+    "service": "心理困擾處理兒童、青少年、成人、老人心理困擾諮詢",
+    "methods": []
   },
   {
     "id": "official-0e367e9185b55aff",
     "name": "安心塾心理治療所",
     "city": "高雄市",
     "district": "苓雅區",
-    "address": "高雄市苓雅區五福一路181號",
     "phone": "(07)2236263",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2356,35 +2354,31 @@
     "schools": [
       "認知行為"
     ],
-    "lat": 22.62651,
-    "lng": 120.31171,
-    "service": "心理諮詢壓力與問題解決網路過度使用諮詢情緒困擾（如焦慮、憂鬱）諮詢兒童心理與親子關係諮詢家庭問題諮詢學習困擾與學習策略因應伴侶互動諮詢職業適應諮詢生涯規劃諮詢兒童與青少年心理發展諮詢心理治療成癮行為心理治療藥酒癮心理治療強迫症認知行為治療創傷壓力後治療情緒困擾心理治療人際困擾心理治療憂鬱與自殺行為心理治療焦慮症心理治療恐慌症心理治療心理衡鑑、心理評估(包含評估與說明)智能評估性格評估神經心理功能評估自傷與自殺風險評估學習困擾心理評估，週一至週五14:3021:00週六09:0012:00"
+    "service": "心理諮詢壓力與問題解決網路過度使用諮詢情緒困擾（如焦慮、憂鬱）諮詢兒童心理與親子關係諮詢家庭問題諮詢學習困擾與學習策略因應伴侶互動諮詢職業適應諮詢生涯規劃諮詢兒童與青少年心理發展諮詢心理治療成癮行為心理治療藥酒癮心理治療強迫症認知行為治療創傷壓力後治療情緒困擾心理治療人際困擾心理治療憂鬱與自殺行為心理治療焦慮症心理治療恐慌症心理治療心理衡鑑、心理評估(包含評估與說明)智能評估性格評估神經心理功能評估自傷與自殺風險評估學習困擾心理評估，週一至週五14:3021:00週六09:0012:00",
+    "methods": [
+      "認知行為治療"
+    ]
   },
   {
     "id": "official-ee1dda6787193f63",
     "name": "安心田心理諮商所",
     "city": "高雄市",
     "district": "苓雅區",
-    "address": "高雄市苓雅區林泉街8巷22號1樓",
     "phone": "(07)7263880",
     "sources": [
       "https://data.gov.tw/dataset/43827"
     ],
     "snapshot": "2026-12-08",
-    "topics": [
-      "家庭與伴侶"
-    ],
+    "topics": [],
     "schools": [],
-    "lat": 22.624309,
-    "lng": 120.3197509,
-    "service": "關係探索、瑜珈身心療法、專注力系列、家庭關係系列，週一至週五：09:30~18:30"
+    "service": "關係探索、瑜珈身心療法、專注力系列、家庭關係系列，週一至週五：09:30~18:30",
+    "methods": []
   },
   {
     "id": "official-0a0f923060550cb1",
     "name": "宇智心理治療所",
     "city": "高雄市",
     "district": "鳳山區",
-    "address": "高雄市鳳山區文衡路490號2樓",
     "phone": "(07)7775580",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2393,58 +2387,53 @@
     "topics": [
       "兒童與青少年",
       "家庭與伴侶",
+      "睡眠",
       "情緒與壓力"
     ],
     "schools": [],
-    "lat": 22.6410586,
-    "lng": 120.349999,
-    "service": "心理治療、心理諮詢、評估智能、性向評估、情緒困擾、兒童偏差行為、青少年偏差行為、挫折忍受力、家庭婚姻問題諮詢、失眠、憂鬱、焦慮、神經衰弱、健康管理，週一至週六9:0021:00"
+    "service": "心理治療、心理諮詢、評估智能、性向評估、情緒困擾、兒童偏差行為、青少年偏差行為、挫折忍受力、家庭婚姻問題諮詢、失眠、憂鬱、焦慮、神經衰弱、健康管理，週一至週六9:0021:00",
+    "methods": []
   },
   {
     "id": "official-27060dc595b2c22d",
     "name": "路以心理治療所",
     "city": "高雄市",
     "district": "鳳山區",
-    "address": "高雄市鳳山區瑞春街4號",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/43827"
     ],
     "snapshot": "2026-12-08",
     "topics": [
-      "兒童與青少年",
-      "情緒與壓力"
+      "兒童與青少年"
     ],
     "schools": [],
-    "lat": 22.5981399,
-    "lng": 120.325525,
-    "service": "情緒團體課、桌遊團體課、兒童發展講座、兒童專注力團體班，預約0975-375-759"
+    "service": "情緒團體課、桌遊團體課、兒童發展講座、兒童專注力團體班，預約0975-375-759",
+    "methods": []
   },
   {
     "id": "official-14583e705a089849",
     "name": "心旅心理諮商所",
     "city": "高雄市",
     "district": "鼓山區",
-    "address": "高雄市鼓山區鼓山三路236號1樓",
     "phone": "(07)5313381",
     "sources": [
       "https://data.gov.tw/dataset/43827"
     ],
     "snapshot": "2026-12-08",
     "topics": [
+      "性與親密關係",
       "情緒與壓力"
     ],
     "schools": [],
-    "lat": 22.6556426,
-    "lng": 120.2751821,
-    "service": "自我探索、個人成長、親密關係、生涯發展、親職教育，或職場適應與情緒與壓力管理，週一至週六9:0021:00"
+    "service": "自我探索、個人成長、親密關係、生涯發展、親職教育，或職場適應與情緒與壓力管理，週一至週六9:0021:00",
+    "methods": []
   },
   {
     "id": "official-ea6df2888b003806",
     "name": "繪心庭心理諮商所",
     "city": "高雄市",
     "district": "鼓山區",
-    "address": "高雄市鼓山區華榮路228號7樓",
     "phone": "(07)5530101",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2454,16 +2443,16 @@
       "家庭與伴侶"
     ],
     "schools": [],
-    "lat": 22.6642823,
-    "lng": 120.2971556,
-    "service": "諮商服務，演講講座，療育性小團體，生涯規劃與諮詢，婚姻及伴侶諮商，三寶卡片及繪本，繪心卡，週一至週六9:0021:00"
+    "service": "諮商服務，演講講座，療育性小團體，生涯規劃與諮詢，婚姻及伴侶諮商，三寶卡片及繪本，繪心卡，週一至週六9:0021:00",
+    "methods": [
+      "伴侶／婚姻諮商"
+    ]
   },
   {
     "id": "official-76ad97459fc2912e",
     "name": "芯安心理諮商所",
     "city": "高雄市",
     "district": "鼓山區",
-    "address": "高雄市鼓山區裕誠路1515號",
     "phone": "(07)5541515",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2473,16 +2462,16 @@
       "家庭與伴侶"
     ],
     "schools": [],
-    "lat": 22.6648948,
-    "lng": 120.295188,
-    "service": "個人心理諮商、夫妻心理諮商、家庭諮商、成長支持團體、心理成長課程，週一至週五9:0012:00"
+    "service": "個人心理諮商、夫妻心理諮商、家庭諮商、成長支持團體、心理成長課程，週一至週五9:0012:00",
+    "methods": [
+      "家族治療"
+    ]
   },
   {
     "id": "official-01bc3c65e0f0167a",
     "name": "藍秀宏心理諮商所",
     "city": "高雄市",
     "district": "鼓山區",
-    "address": "高雄市鼓山區博愛二路343號5樓之2",
     "phone": "",
     "sources": [
       "https://data.gov.tw/dataset/43827"
@@ -2493,8 +2482,9 @@
       "創傷與復原"
     ],
     "schools": [],
-    "lat": 22.6632237,
-    "lng": 120.3030704,
-    "service": "兒童遊戲治療、青少年輔導、悲傷輔導、創傷治療、自我覺察與成長、自我潛能開發，預約0988-271-987"
+    "service": "兒童遊戲治療、青少年輔導、悲傷輔導、創傷治療、自我覺察與成長、自我潛能開發，預約0988-271-987",
+    "methods": [
+      "遊戲治療"
+    ]
   }
 ]

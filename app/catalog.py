@@ -12,6 +12,8 @@ import psycopg
 from psycopg.types.json import Jsonb
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from .lexicon import classify_public_text
+
 ROOT = Path(__file__).resolve().parents[1]
 DSN = os.getenv("DATABASE_URL", "postgresql://atlas:atlas@localhost:55432/atlas")
 Dataset = Literal["official", "demo"]
@@ -39,15 +41,13 @@ class Entry(BaseModel):
     name: str = Field(min_length=1)
     city: str = Field(min_length=1)
     district: str = Field(min_length=1)
-    address: str
     phone: str
     practitioner: str = ""
     topics: list[str]
+    methods: list[str] = Field(default_factory=list)
     schools: list[str]
     sources: list[str]
     snapshot: date
-    lat: float | None = Field(default=None, ge=-90, le=90)
-    lng: float | None = Field(default=None, ge=-180, le=180)
     service: str = ""
     remote: bool | None = None
     program: Program | None = None
@@ -76,8 +76,8 @@ def replace(conn, dataset: Dataset, path: Path):
     if not entries or len(ids) != len(entries):
         raise ValueError("快照為空或識別碼重複")
     for r in entries:
-        if not r.id.startswith(dataset + "-") or (r.lat is None) != (r.lng is None):
-            raise ValueError("資料區或座標不符")
+        if not r.id.startswith(dataset + "-"):
+            raise ValueError("資料區不符")
         if dataset == "official" and (
             not r.sources
             or any(not s.startswith("https://data.gov.tw/dataset/") for s in r.sources)
@@ -91,9 +91,9 @@ def replace(conn, dataset: Dataset, path: Path):
         conn.execute("DELETE FROM resources WHERE dataset=%s", (dataset,))
         with conn.cursor() as cur:
             cur.executemany(
-                "INSERT INTO resources VALUES (%s,%s,%s,ST_SetSRID(ST_MakePoint(%s,%s),4326)::geography)",
+                "INSERT INTO resources (id,dataset,payload) VALUES (%s,%s,%s)",
                 [
-                    (r.id, dataset, Jsonb(r.model_dump(mode="json")), r.lng, r.lat)
+                    (r.id, dataset, Jsonb(r.model_dump(mode="json")))
                     for r in entries
                 ],
             )
@@ -101,11 +101,31 @@ def replace(conn, dataset: Dataset, path: Path):
 
 def initialize(conn):
     conn.execute((ROOT / "app/schema.sql").read_text())
+    conn.execute("DROP INDEX IF EXISTS resource_location")
+    conn.execute("ALTER TABLE resources DROP COLUMN IF EXISTS location")
+    conn.execute("DROP EXTENSION IF EXISTS postgis CASCADE")
     for dataset in ("official", "demo"):
         if not conn.execute(
             "SELECT 1 FROM snapshots WHERE dataset=%s", (dataset,)
         ).fetchone():
             replace(conn, dataset, ROOT / f"data/{dataset}.json")
+    legacy_rows = conn.execute(
+        "SELECT id, payload FROM resources "
+        "WHERE payload ? 'address' OR payload ? 'lat' OR payload ? 'lng' "
+        "OR NOT (payload ? 'methods')"
+    ).fetchall()
+    for ident, stored in legacy_rows:
+        payload = dict(stored)
+        payload.pop("address", None)
+        payload.pop("lat", None)
+        payload.pop("lng", None)
+        service = payload.get("service", "")
+        if service and "methods" not in payload:
+            payload["topics"], payload["methods"] = classify_public_text(service)
+        payload.setdefault("methods", [])
+        conn.execute(
+            "UPDATE resources SET payload=%s WHERE id=%s", (Jsonb(payload), ident)
+        )
 
 
 if __name__ == "__main__":

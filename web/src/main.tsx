@@ -14,8 +14,6 @@ import {
   Database,
   Flag,
   Layers3,
-  LocateFixed,
-  Map as MapIcon,
   MapPin,
   MessageCircle,
   SlidersHorizontal,
@@ -25,6 +23,10 @@ import {
 import {
   api,
   crisis,
+  methodDescriptions,
+  methods,
+  programAudiences,
+  programsList,
   schools,
   sourceLabel,
   sourceNames,
@@ -33,7 +35,6 @@ import {
   type Dataset,
   type Entry,
 } from "./domain";
-import MapPanel from "./MapPanel";
 import "./style.css";
 
 type Meta = {
@@ -42,15 +43,20 @@ type Meta = {
   snapshot: string;
 };
 type Results = { items: Entry[]; totalCount: number };
-type Modal = "guide" | "compare" | "sources" | "scales" | "detail" | null;
+type Modal =
+  | "guide"
+  | "compare"
+  | "sources"
+  | "scales"
+  | "subsidy"
+  | "detail"
+  | null;
 const empty = { items: [], totalCount: 0 };
 const blank = {
   city: "",
   district: "",
   topics: [] as string[],
-  school: "",
-  subsidy: "",
-  radius: "",
+  methods: [] as string[],
 };
 function App() {
   const [dataset, setDataset] = useState<Dataset>("official"),
@@ -63,10 +69,7 @@ function App() {
     [retry, setRetry] = useState(0);
   const [modal, setModal] = useState<Modal>(null),
     [selected, setSelected] = useState<Entry | null>(null),
-    [mapped, setMapped] = useState(false),
-    [advanced, setAdvanced] = useState(false);
-  const [position, setPosition] = useState<GeolocationCoordinates | null>(null),
-    [geoMsg, setGeoMsg] = useState("");
+    [programAudience, setProgramAudience] = useState("");
   const [saved, setSaved] = useState<string[]>(() => {
     try {
       const ids = JSON.parse(localStorage.getItem("atlas-saved") || "[]");
@@ -81,7 +84,7 @@ function App() {
   const [text, setText] = useState(""),
     [excluded, setExcluded] = useState<string[]>([]);
   const [report, setReport] = useState(false),
-    [field, setField] = useState("地址"),
+    [field, setField] = useState("電話"),
     [message, setMessage] = useState(""),
     [receipt, setReceipt] = useState(""),
     [submitting, setSubmitting] = useState(false),
@@ -89,6 +92,13 @@ function App() {
   const [undo, setUndo] = useState<typeof blank | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const guideTags = suggest(text);
+  const suggestedPrograms = programsList.filter((program) =>
+    program.cues.length
+      ? program.cues.some((cue) =>
+          text.toLocaleLowerCase().includes(cue.toLocaleLowerCase()),
+        )
+      : guideTags.some((tag) => program.topics.includes(tag.tag)),
+  );
   const update = (f: Partial<typeof blank>) => {
     setFilters((v) => ({ ...v, ...f }));
     setPage(1);
@@ -113,12 +123,9 @@ function App() {
     const qs = new URLSearchParams({ dataset, page: String(page) });
     for (const [k, v] of Object.entries(filters)) {
       if (k === "topics") filters.topics.forEach((t) => qs.append("topics", t));
-      else if (k !== "radius" && v) qs.set(k, String(v));
-    }
-    if (position && filters.radius) {
-      qs.set("lat", String(position.latitude));
-      qs.set("lng", String(position.longitude));
-      qs.set("radiusKm", filters.radius);
+      else if (k === "methods")
+        filters.methods.forEach((method) => qs.append("methods", method));
+      else if (v) qs.set(k, String(v));
     }
     setLoading(true);
     setError("");
@@ -142,7 +149,7 @@ function App() {
         if (!controller.signal.aborted) setLoading(false);
       });
     return () => controller.abort();
-  }, [dataset, page, filters, position, retry]);
+  }, [dataset, page, filters, retry]);
   useEffect(() => {
     if (modal && !dialog.current?.open) dialog.current?.showModal();
     if (!modal && dialog.current?.open) dialog.current.close();
@@ -187,24 +194,8 @@ function App() {
     setMessage("");
     setReceipt("");
     setFormError("");
-    setField("地址");
+    setField("電話");
   }, []);
-  const locate = () => {
-    if (!navigator.geolocation) {
-      setGeoMsg("此裝置未提供定位，請選擇縣市。");
-      return;
-    }
-    setGeoMsg("正在取得位置…");
-    navigator.geolocation.getCurrentPosition(
-      (p) => {
-        setPosition(p.coords);
-        setGeoMsg("已取得位置");
-        update({ radius: "5" });
-      },
-      () => setGeoMsg("無法取得定位，仍可使用縣市與行政區篩選。"),
-      { timeout: 8000 },
-    );
-  };
   const jump = () =>
     document.getElementById("explore")?.scrollIntoView({ behavior: "smooth" });
   const send = async (e: React.FormEvent) => {
@@ -232,9 +223,7 @@ function App() {
     filters.city,
     filters.district,
     ...filters.topics,
-    filters.school,
-    filters.subsidy,
-    filters.radius,
+    ...filters.methods,
   ].filter(Boolean).length;
   return (
     <>
@@ -253,15 +242,15 @@ function App() {
             </button>
             <button onClick={() => setModal("guide")}>
               <MessageCircle />
-              情境引導
-            </button>
-            <button onClick={() => setModal("sources")}>
-              <BookOpen />
-              資料說明
+              尋徑指南
             </button>
             <button onClick={() => setModal("scales")}>
               <ClipboardList />
               心情自評
+            </button>
+            <button onClick={() => setModal("subsidy")}>
+              <Building2 />
+              補助方案
             </button>
           </nav>
           <button className="saved" onClick={() => setModal("compare")}>
@@ -372,67 +361,37 @@ function App() {
                   ))}
                 </div>
               </fieldset>
-              <label>
-                補助方案
-                <select
-                  aria-label="補助方案"
-                  value={filters.subsidy}
-                  onChange={(e) => update({ subsidy: e.target.value })}
-                >
-                  {["", "有補助", "中央", "地方", "尚有名額"].map((s) => (
-                    <option key={s} value={s}>
-                      {s || "全部方案"}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <button
-                className="more"
-                aria-expanded={advanced}
-                onClick={() => setAdvanced(!advanced)}
-              >
-                <SlidersHorizontal size={15} /> 學派與距離{" "}
-                <span>{advanced ? "−" : "+"}</span>
-              </button>
-              {advanced && (
-                <>
-                  <label>
-                    心理學派
-                    <select
-                      aria-label="心理學派"
-                      value={filters.school}
-                      onChange={(e) => update({ school: e.target.value })}
-                    >
-                      <option value="">全部學派</option>
-                      {Object.keys(schools).map((s) => (
-                        <option key={s}>{s}</option>
-                      ))}
-                    </select>
-                  </label>
-                  <button className="outline" onClick={locate}>
-                    <LocateFixed />
-                    使用我的位置
-                  </button>
-                  {position && (
-                    <label>
-                      搜尋半徑
-                      <select
-                        aria-label="搜尋半徑"
-                        value={filters.radius}
-                        onChange={(e) => update({ radius: e.target.value })}
-                      >
-                        <option value="">不限距離</option>
-                        {[1, 3, 5, 10, 20, 50].map((n) => (
-                          <option key={n} value={n}>
-                            {n} 公里
-                          </option>
+              <fieldset>
+                <legend>治療方式</legend>
+                {topics.map((topic) => {
+                  const topicMethods = methods.filter(
+                    (method) => method.topic === topic,
+                  );
+                  if (!topicMethods.length) return null;
+                  return (
+                    <div className="methodGroup" key={topic}>
+                      <strong>{topic}</strong>
+                      <div className="tags">
+                        {topicMethods.map(({ name }) => (
+                          <button
+                            key={name}
+                            aria-pressed={filters.methods.includes(name)}
+                            onClick={() =>
+                              update({
+                                methods: filters.methods.includes(name)
+                                  ? filters.methods.filter((v) => v !== name)
+                                  : [...filters.methods, name],
+                              })
+                            }
+                          >
+                            {name}
+                          </button>
                         ))}
-                      </select>
-                    </label>
-                  )}
-                  <p role="status">{geoMsg}</p>
-                </>
-              )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </fieldset>
               {undo && (
                 <button
                   className="textBtn"
@@ -460,13 +419,6 @@ function App() {
                       : `官方名冊快照 · 涵蓋 ${Object.keys(meta?.cities || {}).length} 個縣市`}
                   </small>
                 </div>
-                <button
-                  className="outline"
-                  aria-pressed={mapped}
-                  onClick={() => setMapped(!mapped)}
-                >
-                  <MapIcon /> {mapped ? "收合地圖" : "查看地圖"}
-                </button>
               </div>
               {filterCount > 0 && (
                 <p className="filterNote">已套用 {filterCount} 個條件</p>
@@ -482,9 +434,6 @@ function App() {
                 </div>
               ) : (
                 <>
-                  {mapped && (
-                    <MapPanel items={results.items} open={openDetail} />
-                  )}
                   {results.items.length === 0 ? (
                     <div className="empty">
                       <Compass />
@@ -493,13 +442,13 @@ function App() {
                       <button
                         className="primary"
                         onClick={() =>
-                          filters.topics.length
-                            ? update({ topics: [] })
+                          filters.topics.length || filters.methods.length
+                            ? update({ topics: [], methods: [] })
                             : reset()
                         }
                       >
-                        {filters.topics.length
-                          ? "移除議題限制"
+                        {filters.topics.length || filters.methods.length
+                          ? "移除議題與治療方式限制"
                           : "清除篩選條件"}
                       </button>
                     </div>
@@ -533,10 +482,6 @@ function App() {
                               {r.name}
                             </button>
                           </h4>
-                          <p className="address">
-                            <Building2 />
-                            {r.address || "地址待確認"}
-                          </p>
                           <div className="cardTags">
                             {r.topics.length ? (
                               r.topics.map((t) => <span key={t}>{t}</span>)
@@ -549,13 +494,15 @@ function App() {
                                     : "心理諮商所"}
                               </span>
                             )}
+                            {r.methods.map((method) => (
+                              <span key={method}>{method}</span>
+                            ))}
                             {r.program && <span>{r.quota}</span>}
                           </div>
                           <div className="cardFoot">
                             <small>
                               <span className="dot" />
                               {sourceLabel(r)}
-                              {r.km != null && " · " + r.km + " km"}
                             </small>
                             <button onClick={() => openDetail(r)}>
                               查看詳情 <ArrowUpRight />
@@ -666,33 +613,106 @@ function App() {
                 </div>
               ) : (
                 <>
-                  {guideTags.map((t) => (
-                    <label className="choice" key={t.tag}>
-                      <input
-                        type="checkbox"
-                        checked={!excluded.includes(t.tag)}
-                        onChange={() =>
-                          setExcluded(
-                            excluded.includes(t.tag)
-                              ? excluded.filter((v) => v !== t.tag)
-                              : [...excluded, t.tag],
-                          )
-                        }
-                      />
-                      {t.tag} <small>依據「{t.word}」</small>
-                    </label>
-                  ))}
+                  {guideTags.map((t) => {
+                    const topicKey = "topic:" + t.tag;
+                    return (
+                      <div className="guideSuggestion" key={t.tag}>
+                        <label className="choice">
+                          <input
+                            type="checkbox"
+                            checked={!excluded.includes(topicKey)}
+                            onChange={() =>
+                              setExcluded(
+                                excluded.includes(topicKey)
+                                  ? excluded.filter((v) => v !== topicKey)
+                                  : [...excluded, topicKey],
+                              )
+                            }
+                          />
+                          {t.tag} <small>依據「{t.word}」</small>
+                        </label>
+                        {t.methods.map((method) => {
+                          const methodKey = "method:" + method.name;
+                          return (
+                            <label
+                              className="choice methodChoice"
+                              key={method.name}
+                            >
+                              <input
+                                type="checkbox"
+                                disabled={excluded.includes(topicKey)}
+                                checked={
+                                  !excluded.includes(topicKey) &&
+                                  !excluded.includes(methodKey)
+                                }
+                                onChange={() =>
+                                  setExcluded(
+                                    excluded.includes(methodKey)
+                                      ? excluded.filter((v) => v !== methodKey)
+                                      : [...excluded, methodKey],
+                                  )
+                                }
+                              />
+                              可以詢問心理師是否提供：{method.name}
+                              <small>依據「{method.word}」</small>
+                              <small className="methodPlain">{method.plain}</small>
+                            </label>
+                          );
+                        })}
+                      </div>
+                    );
+                  })}
+                  {suggestedPrograms.length > 0 && (
+                    <div className="guidePrograms">
+                      <h3>可能適用的方案</h3>
+                      <ul>
+                        {suggestedPrograms.map((program) => (
+                          <li key={program.id}>
+                            <a
+                              href={program.url}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              {program.name} <ArrowUpRight />
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                      <p className="muted">
+                        資格與服務內容請以官方公告為準。
+                      </p>
+                    </div>
+                  )}
                   {text && !guideTags.length && (
                     <p>目前沒有比對到標籤，可返回資源列表手動選擇議題。</p>
                   )}
                   <button
                     className="primary"
-                    disabled={!guideTags.some((t) => !excluded.includes(t.tag))}
+                    disabled={
+                      !guideTags.some(
+                        (tag) =>
+                          !excluded.includes("topic:" + tag.tag) ||
+                          tag.methods.some(
+                            (method) =>
+                              !excluded.includes("topic:" + tag.tag) &&
+                              !excluded.includes("method:" + method.name),
+                          ),
+                      )
+                    }
                     onClick={() => {
                       update({
                         topics: guideTags
                           .map((t) => t.tag)
-                          .filter((t) => !excluded.includes(t)),
+                          .filter((tag) => !excluded.includes("topic:" + tag)),
+                        methods: guideTags.flatMap((tag) =>
+                          tag.methods
+                            .filter(
+                              (method) =>
+                                !excluded.includes("topic:" + tag.tag) &&
+                                !excluded.includes("method:" + method.name),
+                            )
+                            .map((method) => method.name),
+                        ),
                       });
                       setModal(null);
                       jump();
@@ -704,6 +724,60 @@ function App() {
               )}
               <p className="muted">
                 本機詞彙比對只協助選擇搜尋條件，無法評估或診斷個人狀況。
+                關鍵字不理解否定句；請確認勾選內容符合你的需求。
+              </p>
+            </>
+          )}
+          {modal === "subsidy" && (
+            <>
+              <Building2 className="modalIcon" />
+              <h2 id="dialog-title">特定對象方案</h2>
+              <p>
+                以下僅列官方方案名稱與來源。資格、次數、費用及申請方式請直接查閱官方公告。
+              </p>
+              <strong className="audiencePrompt">我是…</strong>
+              <div className="tags audienceFilters">
+                <button
+                  aria-pressed={!programAudience}
+                  onClick={() => setProgramAudience("")}
+                >
+                  全部對象
+                </button>
+                {programAudiences.map((audience) => (
+                  <button
+                    key={audience}
+                    aria-pressed={programAudience === audience}
+                    onClick={() => setProgramAudience(audience)}
+                  >
+                    {audience}
+                  </button>
+                ))}
+              </div>
+              <ul className="subsidyList">
+                {programsList
+                  .filter(
+                    (program) =>
+                      !programAudience ||
+                      program.audienceGroup === programAudience,
+                  )
+                  .map((program) => (
+                    <li key={program.id}>
+                      <strong>{program.name}</strong>
+                      <p>
+                        {program.organization} · 適用對象：{program.audience}
+                      </p>
+                      <a
+                        href={program.url}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        前往官方資訊 <ArrowUpRight />
+                      </a>
+                    </li>
+                  ))}
+              </ul>
+              <p className="muted">
+                托育人員方案目前未列入：尚未確認可供本清單使用的官方方案連結。
               </p>
             </>
           )}
@@ -713,6 +787,9 @@ function App() {
               <h2 id="dialog-title">資料來源與使用說明</h2>
               <p>
                 官方盤點收錄可核對的機構名冊。每筆詳情附來源與快照日期，聯絡前請向機構確認服務現況。
+              </p>
+              <p>
+                議題與治療方式標籤只依機構公開服務內容比對，不代表個別心理師專長；無公開服務說明的機構不會推定標籤。
               </p>
               <ul>
                 {Object.entries(sourceNames).map(([id, title]) => (
@@ -753,9 +830,18 @@ function App() {
                   <a href="/scales/epds/">愛丁堡產後憂鬱量表（EPDS）</a>
                   ：孕產期，最近七天，10 題
                 </li>
+                <li>
+                  <a
+                    href="https://www.tip.org.tw/evaluatefree"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    華人心理治療基金會免費心理健康檢測 <ArrowUpRight />
+                  </a>
+                </li>
               </ul>
               <p className="muted">
-                結果僅供自我覺察，不能取代專業診斷。分數偏高或心裡不舒服時，可以回到「探索資源」找附近的諮商資源。
+                結果僅供自我覺察，不能取代專業診斷。分數偏高或心裡不舒服時，可以回到「探索資源」依縣市與行政區找諮商資源。
               </p>
               <div className="crisis">
                 <h3>需要時可以聯絡支持</h3>
@@ -793,7 +879,7 @@ function App() {
                   ))}
                 </div>
               ) : (
-                <p>點選資源卡片上的書籤，即可在這裡比較地址、專長與補助。</p>
+                <p>點選資源卡片上的書籤，即可在這裡比較地區、專長與方案。</p>
               )}
             </>
           )}
@@ -841,7 +927,7 @@ function App() {
                         value={field}
                         onChange={(e) => setField(e.target.value)}
                       >
-                        {["地址", "電話", "專長", "補助", "其他"].map((f) => (
+                        {["電話", "專長", "補助", "其他"].map((f) => (
                           <option key={f}>{f}</option>
                         ))}
                       </select>
@@ -875,10 +961,15 @@ function App() {
 }
 function Facts({ r }: { r: Entry }) {
   const entries = [
-    ["地址", r.address],
     ["聯絡電話", r.phone],
     ["心理師", r.practitioner],
     ["議題與專長", r.topics.join("、")],
+    [
+      "治療方式",
+      r.methods
+        .map((method) => method + " · " + (methodDescriptions[method] || ""))
+        .join("、"),
+    ],
     [
       "學派與取向",
       r.schools.map((s) => s + " · " + (schools[s] || "")).join("、"),

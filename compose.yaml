@@ -1,8 +1,6 @@
 services:
   db:
-    image: postgis/postgis:16-3.4-alpine
-    # 這個映像只有 amd64 版；在 Apple 晶片的 Mac 上由 Docker Desktop 模擬執行
-    platform: linux/amd64
+    image: postgres:16-alpine
     environment:
       POSTGRES_USER: atlas
       POSTGRES_PASSWORD: atlas

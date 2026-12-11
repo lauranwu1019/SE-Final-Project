@@ -10,7 +10,6 @@ const queries = [
     dataset: "demo",
     city: "臺北市",
     topics: "兒童與青少年",
-    subsidy: "尚有名額",
   },
   { dataset: "official", city: "臺北市" },
   { dataset: "official", city: "新北市" },

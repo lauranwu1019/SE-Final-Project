@@ -1,0 +1,42 @@
+[
+  {
+    "id": "youth-mental-health",
+    "name": "15-45歲青壯世代心理健康支持方案",
+    "organization": "衛生福利部",
+    "audience": "15–45歲；其他資格條件依官方公告",
+    "audienceGroup": "15–45歲",
+    "url": "https://sps.mohw.gov.tw/mhs",
+    "topics": ["情緒與壓力", "睡眠", "家庭與伴侶"],
+    "cues": []
+  },
+  {
+    "id": "worker-counseling",
+    "name": "勞工心理諮商服務",
+    "organization": "財團法人職業災害預防及重建中心",
+    "audience": "勞工；適用資格依官方公告",
+    "audienceGroup": "在職勞工",
+    "url": "https://ohh.coapre.org.tw/home",
+    "topics": ["情緒與壓力"],
+    "cues": ["工作壓力", "職場", "同事", "職災"]
+  },
+  {
+    "id": "military-mental-health",
+    "name": "國軍心理健康照護方案",
+    "organization": "國防部",
+    "audience": "國軍相關對象；適用資格依官方公告",
+    "audienceGroup": "國軍",
+    "url": "https://gpwd-mhcp.mnd.gov.tw/",
+    "topics": ["情緒與壓力", "創傷與復原"],
+    "cues": ["國軍", "軍人", "軍校", "部隊"]
+  },
+  {
+    "id": "sexual-trauma-recovery",
+    "name": "性創傷復原中心計畫",
+    "organization": "衛生福利部",
+    "audience": "服務對象與申請方式依官方公告",
+    "audienceGroup": "性創傷相關",
+    "url": "https://www.mohw.gov.tw/dl-98460-2b9e955f-261c-4476-a7c0-29abbccbde4b.html",
+    "topics": ["創傷與復原"],
+    "cues": ["性侵", "性騷擾", "性剝削", "私密影像", "性創傷"]
+  }
+]
