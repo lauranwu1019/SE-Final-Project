@@ -1,8 +1,6 @@
 digraph G {graph [bgcolor="#fffefa",pad=".18",nodesep=".38",ranksep=".45",fontname="Noto Sans CJK TC"]; node [fontname="Noto Sans CJK TC",fontsize=12,shape=box,style="rounded,filled",color="#688477",fillcolor="#eff4eb",margin=".14,.08"]; edge [fontname="Noto Sans CJK TC",fontsize=10,color="#567467",arrowsize=.7];
- rankdir=LR; user[label="«actor»
-求助民眾",shape=plaintext]; importer[label="«actor»
-專案維護者",shape=plaintext];
+ rankdir=LR; user[label="«actor»\n求助民眾／照顧者",shape=plaintext]; importer[label="«actor»\n專案維護者",shape=plaintext];
  subgraph cluster_product {label="心徑心理資源圖鑑";fontname="Noto Sans CJK TC";color="#bccbbd"; node [shape=ellipse];
- a[label="搜尋與篩選資源"]; b[label="依情境選擇議題"]; c[label="查看詳情與來源"]; d[label="收藏與比較"]; e[label="提交勘誤"]; f[label="匯入官方快照"]; g[label="重設示範資料"];}
- user->{a b c d e}[dir=none];importer->{f g}[dir=none];b->a[style=dashed,label="«extend»"];
+ a[label="搜尋資源\n縣市／行政區／議題／治療方式"]; b[label="依情境選擇議題與治療方式"]; c[label="查看詳情與來源"]; d[label="收藏與比較"]; e[label="提交勘誤"]; h[label="瀏覽特定對象方案"]; i[label="使用心情自評"]; f[label="匯入官方快照"]; g[label="重設示範資料"]; j[label="維護詞典與方案清單"];}
+ user->{a b c d e h i}[dir=none];importer->{f g j}[dir=none];b->a[style=dashed,label="«extend»"];
 }
