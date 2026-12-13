@@ -4,13 +4,37 @@
 
 ## 啟動
 
-### Mac 一鍵啟動
+安裝分成兩步：**第一步安裝 Docker Desktop，第二步啟動心徑專案**。Docker 安裝程序會從 Docker 官方最新版下載網址取得安裝檔並開啟安裝畫面；安裝及首次啟動仍需依作業系統提示由使用者確認。安裝完成並等 Docker 顯示執行中後，再執行心徑專案啟動器。
 
-1. 安裝 [Docker Desktop for Mac](https://www.docker.com/products/docker-desktop/)（M 系列晶片選 Apple Silicon 版），第一次開啟時完成它的設定畫面。
-2. 解壓或 clone 完整專案，在 Finder 雙擊專案最上層的 `start-mac.command`。
-3. 終端機視窗會依序檢查 Docker、在 Docker 沒開時幫你開啟 Docker Desktop、建立並啟動服務，網站準備好後自動用瀏覽器開啟 **http://localhost:3000**。
+### 第一步：安裝 Docker Desktop
 
-腳本不會替電腦安裝任何軟體。缺少 Docker、Docker 沒在執行、3000 埠被其他程式占用或網站沒有回應時，視窗會停下來說明原因與處理方式。第一次啟動需連網下載映像及依賴，可能要幾分鐘。關掉終端機視窗不會停止網站；要停止時在專案資料夾執行 `docker compose down`。
+#### macOS
+
+1. 在心徑專案資料夾雙擊 `install-docker-mac.command`。
+2. 程序會依 Apple Silicon 或 Intel 自動選擇 Docker 官方最新版下載，下載到「下載項目」並開啟安裝磁碟映像。
+3. 在開啟的視窗將 Docker 拖曳到 Applications，從 Applications 開啟 Docker Desktop，完成首次啟動設定並等它顯示執行中。
+
+此程序不會略過 macOS 的安全性或安裝確認，也不會在背景靜默安裝 Docker。
+
+若 macOS 不允許直接開啟 `.command`，可在 Terminal 執行 `bash install-docker-mac.command`。
+
+#### Windows
+
+1. 在心徑專案資料夾雙擊 `install-docker-windows.cmd`。
+2. 程序會依 x64 或 ARM64 自動從 Docker 官方最新版下載網址取得安裝檔、驗證 Docker 數位簽章，再開啟官方安裝程序。
+3. 依安裝畫面完成安裝與 Windows 權限確認；如安裝程式要求重新啟動，請先重新啟動。再開啟 Docker Desktop，等它顯示執行中。
+
+安裝檔下載到 Windows「下載」資料夾。安裝程序只會啟動官方安裝程式，不會略過 UAC 或其他確認。Docker 官方目前將 Windows ARM64 下載列為 Early Access，請先確認裝置及 Docker 官方支援狀態。
+
+官方安裝說明：[macOS](https://docs.docker.com/desktop/setup/install/mac-install/) · [Windows](https://docs.docker.com/desktop/setup/install/windows-install/)。
+
+### 第二步：啟動心徑專案
+
+#### macOS 一鍵啟動
+
+解壓或 clone 完整專案，在 Finder 雙擊最上層的 `start-mac.command`。它會檢查 Docker，必要時開啟 Docker Desktop、建立並啟動專案服務，網站準備好後自動開啟 **http://localhost:3000**。
+
+第一次啟動需連網下載專案映像及依賴，可能要幾分鐘。若 Docker 尚未安裝，先完成上述第一步。缺少 Docker、3000 埠被占用或網站無回應時，視窗會說明處理方式。關掉終端機不會停止網站；要停止時在專案資料夾執行 `docker compose down`。
 
 第一次雙擊若 macOS 顯示「無法打開」或「無法確認開發者」，到「系統設定 → 隱私權與安全性」，在下方按「強制打開」或「仍要打開」。若顯示沒有執行權限（例如從其他壓縮工具解壓），可在終端機進入專案資料夾後改執行：
 
@@ -18,9 +42,13 @@
 bash start-mac.command
 ```
 
-### 手動啟動（macOS、Linux、Windows）
+#### Windows 一鍵啟動
 
-安裝並開啟 Docker Desktop（Linux 可使用 Docker Engine 與 Compose v2），解壓完整專案後，在含有 `compose.yaml` 的目錄執行：
+Docker Desktop 顯示執行中後，在專案資料夾雙擊 `start-windows.cmd`。啟動器會建立並啟動服務，網站準備好後自動開啟 **http://localhost:3000**。第一次啟動需連網下載專案映像及依賴，可能要幾分鐘。要停止網站，在專案資料夾以 PowerShell 執行 `docker compose down`。
+
+#### Linux 或手動啟動
+
+安裝並開啟 Docker Engine 與 Compose v2，解壓完整專案後，在含有 `compose.yaml` 的目錄執行：
 
 ```sh
 docker compose up --build -d

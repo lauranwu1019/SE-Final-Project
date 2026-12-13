@@ -44,8 +44,8 @@ fi
 echo "[1/4] 檢查 Docker…"
 if ! command -v docker >/dev/null 2>&1; then
   fail "這台 Mac 還沒有安裝 Docker。" \
-    "請到 https://www.docker.com/products/docker-desktop/ 下載 Docker Desktop for Mac" \
-    "（M 系列晶片選 Apple Silicon 版），安裝並開啟一次後，再雙擊這個檔案。"
+    "請先雙擊專案內的 install-docker-mac.command，下載並安裝 Docker Desktop。" \
+    "完成首次啟動並等 Docker 顯示執行中後，再雙擊這個檔案。"
 fi
 if ! docker compose version >/dev/null 2>&1; then
   fail "找到 docker 指令，但沒有 Docker Compose v2（docker compose）。" \
