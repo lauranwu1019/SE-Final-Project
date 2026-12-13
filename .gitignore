@@ -6,4 +6,4 @@ __pycache__/
 .hypothesis/
 .ruff_cache/
 .DS_Store
-.idea/workspace.xml
+.idea/
